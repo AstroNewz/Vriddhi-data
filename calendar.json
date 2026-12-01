@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T02:30:26+05:30",
+  "lastUpdated": "2026-12-01T07:13:53+05:30",
   "events": [
     {
       "symbol": "RPOWER",
@@ -451,8 +451,7 @@
       "symbol": "JWL",
       "name": "Jupiter Wagons",
       "exDividend": "2025-05-30",
-      "earnings": "2025-07-23",
-      "dividendRate": 1.0
+      "earnings": "2025-07-23"
     },
     {
       "symbol": "LTFOODS",
@@ -1583,7 +1582,7 @@
       "name": "Tech Mahindra",
       "exDividend": "2026-10-23",
       "earnings": "2026-10-15",
-      "dividendRate": 51.0
+      "dividendRate": 25.5
     },
     {
       "symbol": "WIPRO",
