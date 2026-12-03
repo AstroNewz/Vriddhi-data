@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T16:08:27+05:30",
+  "lastUpdated": "2026-12-03T20:26:38+05:30",
   "events": [
     {
       "symbol": "MTARTECH",
@@ -1829,13 +1829,6 @@
       "dividendRate": 1.5
     },
     {
-      "symbol": "INFY",
-      "name": "Infosys",
-      "exDividend": "2026-11-03",
-      "earnings": "2026-10-23",
-      "dividendRate": 52.0
-    },
-    {
       "symbol": "JSWSTEEL",
       "name": "JSW Steel",
       "exDividend": "2026-07-07",
@@ -3149,6 +3142,13 @@
       "exDividend": "2026-06-05",
       "earnings": "2027-01-12",
       "dividendRate": 1.65
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys",
+      "exDividend": "2026-11-03",
+      "earnings": "2027-01-13",
+      "dividendRate": 52.0
     },
     {
       "symbol": "CANBK",
