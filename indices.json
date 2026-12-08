@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-08T07:16:33+05:30",
+  "lastUpdated": "2026-12-09T04:56:42+05:30",
   "indices": [
     {
       "code": "SENSEX",
       "name": "BSE Sensex",
-      "value": 84199.85,
-      "change": 402.91,
-      "changePct": 0.48
+      "value": 84539.02,
+      "change": 742.12,
+      "changePct": 0.89
     },
     {
       "code": "NIFTY",
       "name": "Nifty 50",
-      "value": 25921.2,
-      "change": 222.3,
-      "changePct": 0.87
+      "value": 25935.35,
+      "change": 236.45,
+      "changePct": 0.92
     }
   ]
 }
