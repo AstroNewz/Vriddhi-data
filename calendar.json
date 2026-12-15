@@ -1,11 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T11:12:17+05:30",
+  "lastUpdated": "2026-12-15T15:27:26+05:30",
   "events": [
-    {
-      "symbol": "RPOWER",
-      "name": "Reliance Power",
-      "exDividend": "2015-11-19"
-    },
     {
       "symbol": "MTARTECH",
       "name": "MTAR Technologies",
@@ -278,7 +273,7 @@
       "name": "Central Bank of India",
       "exDividend": "2026-05-08",
       "earnings": "2025-07-16",
-      "dividendRate": 1.0
+      "dividendRate": 0.8
     },
     {
       "symbol": "CHOICEIN",
@@ -1268,6 +1263,12 @@
       "exDividend": "2026-09-11",
       "earnings": "2025-08-12",
       "dividendRate": 2.5
+    },
+    {
+      "symbol": "RPOWER",
+      "name": "Reliance Power",
+      "exDividend": "2015-11-19",
+      "earnings": "2025-08-12"
     },
     {
       "symbol": "NSLNISP",
@@ -3121,7 +3122,7 @@
       "name": "Patanjali Foods",
       "exDividend": "2026-12-11",
       "earnings": "2026-11-14",
-      "dividendRate": 4.05
+      "dividendRate": 3.55
     },
     {
       "symbol": "SAMMAANCAP",
