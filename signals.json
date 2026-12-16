@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T15:27:26+05:30",
+  "lastUpdated": "2026-12-16T11:20:30+05:30",
   "reportType": "daily",
   "signals": [
     {
@@ -8,7 +8,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 6.6 vs Financial Services median 20.0",
+        "Very cheap: P/E 6.0 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -21,20 +21,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 10.0 vs Financial Services median 20.0",
-        "Effectively debt-free — strong balance sheet",
-        "Net profit rose every year for 4 years",
-        "Trading above its 200-day average (uptrend)"
-      ],
-      "cautions": []
-    },
-    {
-      "symbol": "CANBK",
-      "name": "Canara Bank",
-      "score": 10.0,
-      "verdict": "Strong",
-      "reasons": [
-        "Very cheap: P/E 5.8 vs Financial Services median 20.0",
+        "Very cheap: P/E 9.0 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -47,7 +34,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 6.3 vs Financial Services median 20.0",
+        "Very cheap: P/E 6.1 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -60,7 +47,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 18.8 vs Capital Goods median 44.5",
+        "Very cheap: P/E 18.3 vs Capital Goods median 44.6",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -73,13 +60,13 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 28.4 vs Automobile and Auto Components median 39.1",
+        "Very cheap: P/E 28.3 vs Automobile and Auto Components median 38.6",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
       ],
       "cautions": [
-        "Overbought (RSI 91) — may be due a pullback"
+        "Overbought (RSI 90) — may be due a pullback"
       ]
     },
     {
@@ -88,7 +75,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 9.2 vs Financial Services median 20.0",
+        "Very cheap: P/E 9.0 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -101,7 +88,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 6.8 vs Financial Services median 20.0",
+        "Very cheap: P/E 6.8 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -114,7 +101,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 10.5 vs Financial Services median 20.0",
+        "Very cheap: P/E 10.6 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -127,7 +114,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 8.5 vs Financial Services median 20.0",
+        "Very cheap: P/E 8.5 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -140,7 +127,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 11.4 vs Financial Services median 20.0",
+        "Very cheap: P/E 11.1 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -153,7 +140,7 @@
       "score": 10.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 7.1 vs Financial Services median 20.0",
+        "Very cheap: P/E 6.8 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -166,7 +153,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 35.7 vs Healthcare median 55.8",
+        "Very cheap: P/E 35.6 vs Healthcare median 57.4",
         "Low debt (D/E 0.04)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -179,14 +166,12 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 31.1 vs Capital Goods median 44.5",
+        "Very cheap: P/E 30.7 vs Capital Goods median 44.6",
         "Low debt (D/E 0.07)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
       ],
-      "cautions": [
-        "Overbought (RSI 77) — may be due a pullback"
-      ]
+      "cautions": []
     },
     {
       "symbol": "AJANTPHARM",
@@ -194,7 +179,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 33.3 vs Healthcare median 55.8",
+        "Very cheap: P/E 33.1 vs Healthcare median 57.4",
         "Low debt (D/E 0.03)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -207,7 +192,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 27.9 vs Healthcare median 55.8",
+        "Very cheap: P/E 27.8 vs Healthcare median 57.4",
         "Low debt (D/E 0.22)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -215,12 +200,27 @@
       "cautions": []
     },
     {
+      "symbol": "BLS",
+      "name": "BLS International Services",
+      "score": 9.0,
+      "verdict": "Strong",
+      "reasons": [
+        "Very cheap: P/E 14.8 vs Consumer Services median 56.6",
+        "Low debt (D/E 0.14)",
+        "Net profit rose every year for 4 years",
+        "Trading above its 200-day average (uptrend)"
+      ],
+      "cautions": [
+        "Overbought (RSI 84) — may be due a pullback"
+      ]
+    },
+    {
       "symbol": "ENGINERSIN",
       "name": "Engineers India",
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Cheaper than peers: P/E 18.8 vs median 21.0",
+        "Cheaper than peers: P/E 18.9 vs median 21.0",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -233,7 +233,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Cheaper than peers: P/E 17.2 vs median 20.0",
+        "Cheaper than peers: P/E 17.0 vs median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -246,7 +246,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Cheaper than peers: P/E 19.2 vs median 20.0",
+        "Cheaper than peers: P/E 19.0 vs median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -259,21 +259,8 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 17.9 vs Automobile and Auto Components median 39.1",
+        "Very cheap: P/E 17.6 vs Automobile and Auto Components median 38.6",
         "Low debt (D/E 0.06)",
-        "Net profit rose every year for 4 years",
-        "Trading above its 200-day average (uptrend)"
-      ],
-      "cautions": []
-    },
-    {
-      "symbol": "HEXT",
-      "name": "Hexaware Technologies",
-      "score": 9.0,
-      "verdict": "Strong",
-      "reasons": [
-        "Very cheap: P/E 22.1 vs Information Technology median 28.1",
-        "Low debt (D/E 0.09)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
       ],
@@ -285,13 +272,13 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Cheaper than peers: P/E 38.4 vs median 44.5",
+        "Cheaper than peers: P/E 38.4 vs median 44.6",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
       ],
       "cautions": [
-        "Overbought (RSI 85) — may be due a pullback"
+        "Overbought (RSI 88) — may be due a pullback"
       ]
     },
     {
@@ -300,13 +287,13 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 44.5 vs Consumer Services median 56.8",
+        "Very cheap: P/E 44.6 vs Consumer Services median 56.6",
         "Low debt (D/E 0.01)",
         "Net profit rose every year for 2 years",
         "Trading above its 200-day average (uptrend)"
       ],
       "cautions": [
-        "Overbought (RSI 72) — may be due a pullback"
+        "Overbought (RSI 74) — may be due a pullback"
       ]
     },
     {
@@ -315,7 +302,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Cheaper than peers: P/E 47.6 vs median 56.8",
+        "Cheaper than peers: P/E 46.9 vs median 56.6",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -328,7 +315,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 32.3 vs Healthcare median 55.8",
+        "Very cheap: P/E 32.8 vs Healthcare median 57.4",
         "Low debt (D/E 0.07)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -341,7 +328,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 22.7 vs Fast Moving Consumer Goods median 45.5",
+        "Very cheap: P/E 22.8 vs Fast Moving Consumer Goods median 45.5",
         "Low debt (D/E 0.37)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -354,7 +341,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Cheaper than peers: P/E 32.0 vs median 39.1",
+        "Cheaper than peers: P/E 31.8 vs median 38.6",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -367,7 +354,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 25.8 vs Realty median 34.3",
+        "Very cheap: P/E 25.6 vs Realty median 34.3",
         "Low debt (D/E 0.14)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -380,7 +367,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 20.1 vs Information Technology median 28.1",
+        "Very cheap: P/E 19.8 vs Information Technology median 27.2",
         "Low debt (D/E 0.09)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -393,7 +380,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 44.6 vs Healthcare median 55.8",
+        "Very cheap: P/E 45.3 vs Healthcare median 57.4",
         "Low debt (D/E 0.04)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -406,7 +393,7 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 18.5 vs Information Technology median 28.1",
+        "Very cheap: P/E 18.1 vs Information Technology median 27.2",
         "Low debt (D/E 0.10)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -419,12 +406,14 @@
       "score": 9.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 30.3 vs Healthcare median 55.8",
+        "Very cheap: P/E 30.3 vs Healthcare median 57.4",
         "Low debt (D/E 0.46)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
       ],
-      "cautions": []
+      "cautions": [
+        "Overbought (RSI 70) — may be due a pullback"
+      ]
     },
     {
       "symbol": "AVANTIFEED",
@@ -432,13 +421,13 @@
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 25.1 vs Fast Moving Consumer Goods median 45.5",
+        "Very cheap: P/E 24.0 vs Fast Moving Consumer Goods median 45.5",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years"
       ],
       "cautions": [
         "Below its 200-day average (downtrend)",
-        "Overbought (RSI 79) — may be due a pullback"
+        "Overbought (RSI 76) — may be due a pullback"
       ]
     },
     {
@@ -447,7 +436,7 @@
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 15.3 vs Financial Services median 20.0",
+        "Very cheap: P/E 15.1 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Trading above its 200-day average (uptrend)"
       ],
@@ -459,7 +448,7 @@
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 14.2 vs Financial Services median 20.0",
+        "Very cheap: P/E 14.1 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Trading above its 200-day average (uptrend)"
       ],
@@ -471,12 +460,24 @@
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 7.8 vs Financial Services median 20.0",
+        "Very cheap: P/E 7.5 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Trading above its 200-day average (uptrend)"
       ],
+      "cautions": []
+    },
+    {
+      "symbol": "CANBK",
+      "name": "Canara Bank",
+      "score": 8.0,
+      "verdict": "Strong",
+      "reasons": [
+        "Very cheap: P/E 5.6 vs Financial Services median 19.9",
+        "Effectively debt-free — strong balance sheet",
+        "Net profit rose every year for 4 years"
+      ],
       "cautions": [
-        "Overbought (RSI 71) — may be due a pullback"
+        "Below its 200-day average (downtrend)"
       ]
     },
     {
@@ -485,7 +486,7 @@
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 22.6 vs Healthcare median 55.8",
+        "Very cheap: P/E 22.6 vs Healthcare median 57.4",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years"
       ],
@@ -499,7 +500,7 @@
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 12.7 vs Financial Services median 20.0",
+        "Very cheap: P/E 12.5 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years"
       ],
@@ -513,7 +514,7 @@
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Cheaper than peers: P/E 44.2 vs median 52.0",
+        "Cheaper than peers: P/E 44.0 vs median 51.7",
         "Low debt (D/E 0.18)",
         "Net profit rose every year for 4 years",
         "Trading above its 200-day average (uptrend)"
@@ -521,12 +522,12 @@
       "cautions": []
     },
     {
-      "symbol": "GILLETTE",
-      "name": "Gillette India",
+      "symbol": "IDBI",
+      "name": "IDBI Bank",
       "score": 8.0,
       "verdict": "Strong",
       "reasons": [
-        "Very cheap: P/E 36.3 vs Fast Moving Consumer Goods median 45.5",
+        "Very cheap: P/E 9.6 vs Financial Services median 19.9",
         "Effectively debt-free — strong balance sheet",
         "Net profit rose every year for 4 years"
       ],
