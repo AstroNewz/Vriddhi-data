@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T23:07:11+05:30",
+  "lastUpdated": "2026-12-22T02:29:06+05:30",
   "events": [
     {
       "symbol": "RPOWER",
@@ -1623,8 +1623,7 @@
       "symbol": "TEJASNET",
       "name": "Tejas Networks",
       "exDividend": "2025-06-19",
-      "earnings": "2026-10-16",
-      "dividendRate": 2.5
+      "earnings": "2026-10-16"
     },
     {
       "symbol": "AXISBANK",
