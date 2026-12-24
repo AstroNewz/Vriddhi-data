@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:24:44+05:30",
+  "lastUpdated": "2026-12-25T00:06:57+05:30",
   "events": [
     {
       "symbol": "MTARTECH",
@@ -297,9 +297,9 @@
     {
       "symbol": "CANFINHOME",
       "name": "Can Fin Homes",
-      "exDividend": "2026-07-03",
+      "exDividend": "2026-12-29",
       "earnings": "2025-07-18",
-      "dividendRate": 16.0
+      "dividendRate": 15.0
     },
     {
       "symbol": "CREDITACC",
@@ -1442,13 +1442,6 @@
       "dividendRate": 1.0
     },
     {
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services",
-      "exDividend": "2026-10-14",
-      "earnings": "2026-10-08",
-      "dividendRate": 48.0
-    },
-    {
       "symbol": "POONAWALLA",
       "name": "Poonawalla Fincorp",
       "exDividend": "2024-01-31",
@@ -1458,13 +1451,6 @@
       "symbol": "DMART",
       "name": "Avenue Supermarts",
       "earnings": "2026-10-10"
-    },
-    {
-      "symbol": "HCLTECH",
-      "name": "HCL Technologies",
-      "exDividend": "2026-10-16",
-      "earnings": "2026-10-12",
-      "dividendRate": 48.0
     },
     {
       "symbol": "RBLBANK",
@@ -1486,13 +1472,6 @@
       "exDividend": "2026-07-17",
       "earnings": "2026-10-14",
       "dividendRate": 1.4
-    },
-    {
-      "symbol": "ICICIGI",
-      "name": "ICICI Lombard General Insurance Company",
-      "exDividend": "2026-10-23",
-      "earnings": "2026-10-14",
-      "dividendRate": 14.0
     },
     {
       "symbol": "360ONE",
@@ -1668,13 +1647,6 @@
       "dividendRate": 11.0
     },
     {
-      "symbol": "LTTS",
-      "name": "L&T Technology Services",
-      "exDividend": "2026-10-27",
-      "earnings": "2026-10-19",
-      "dividendRate": 60.0
-    },
-    {
       "symbol": "ULTRACEMCO",
       "name": "UltraTech Cement",
       "exDividend": "2026-07-30",
@@ -1765,7 +1737,7 @@
       "name": "Hindustan Petroleum Corporation",
       "exDividend": "2026-08-14",
       "earnings": "2026-10-22",
-      "dividendRate": 24.25
+      "dividendRate": 19.25
     },
     {
       "symbol": "ADANIPOWER",
@@ -2347,7 +2319,7 @@
     {
       "symbol": "IOC",
       "name": "Indian Oil Corporation",
-      "exDividend": "2026-08-14",
+      "exDividend": "2026-12-30",
       "earnings": "2026-10-30",
       "dividendRate": 3.25
     },
@@ -2459,7 +2431,7 @@
       "name": "NTPC",
       "exDividend": "2026-11-06",
       "earnings": "2026-10-31",
-      "dividendRate": 12.0
+      "dividendRate": 9.25
     },
     {
       "symbol": "POWERGRID",
@@ -3136,11 +3108,32 @@
       "dividendRate": 1.3
     },
     {
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies",
+      "exDividend": "2026-10-16",
+      "earnings": "2027-01-12",
+      "dividendRate": 48.0
+    },
+    {
       "symbol": "ICICILIFE",
       "name": "ICICI Life Insurance",
       "exDividend": "2026-06-05",
       "earnings": "2027-01-12",
       "dividendRate": 1.65
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "exDividend": "2026-10-14",
+      "earnings": "2027-01-12",
+      "dividendRate": 48.0
+    },
+    {
+      "symbol": "ICICIGI",
+      "name": "ICICI Lombard General Insurance Company",
+      "exDividend": "2026-10-23",
+      "earnings": "2027-01-13",
+      "dividendRate": 14.0
     },
     {
       "symbol": "INFY",
@@ -3162,6 +3155,13 @@
       "exDividend": "2026-07-27",
       "earnings": "2027-01-14",
       "dividendRate": 8.0
+    },
+    {
+      "symbol": "LTTS",
+      "name": "L&T Technology Services",
+      "exDividend": "2026-10-27",
+      "earnings": "2027-01-19",
+      "dividendRate": 60.0
     },
     {
       "symbol": "ADANIGREEN",
