@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-25T00:06:57+05:30",
+  "lastUpdated": "2026-12-26T00:07:43+05:30",
   "events": [
+    {
+      "symbol": "RPOWER",
+      "name": "Reliance Power",
+      "exDividend": "2015-11-19"
+    },
     {
       "symbol": "MTARTECH",
       "name": "MTAR Technologies",
@@ -1008,7 +1013,7 @@
     {
       "symbol": "IRCON",
       "name": "IRCON International",
-      "exDividend": "2026-09-17",
+      "exDividend": "2026-12-31",
       "earnings": "2025-08-06",
       "dividendRate": 1.9
     },
@@ -1036,7 +1041,7 @@
     {
       "symbol": "RVNL",
       "name": "Rail Vikas Nigam",
-      "exDividend": "2026-08-18",
+      "exDividend": "2026-12-31",
       "earnings": "2025-08-06",
       "dividendRate": 1.71
     },
@@ -1263,12 +1268,6 @@
       "exDividend": "2026-09-11",
       "earnings": "2025-08-12",
       "dividendRate": 2.5
-    },
-    {
-      "symbol": "RPOWER",
-      "name": "Reliance Power",
-      "exDividend": "2015-11-19",
-      "earnings": "2025-08-12"
     },
     {
       "symbol": "NSLNISP",

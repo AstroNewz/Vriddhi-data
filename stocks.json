@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T00:06:57+05:30",
+  "lastUpdated": "2026-12-26T00:07:43+05:30",
   "stocks": [
     {
       "symbol": "360ONE",
@@ -13,7 +13,7 @@
       "roe": 12.7,
       "eps": 29.6,
       "bookValue": 254.4,
-      "dividendYield": 1.07,
+      "dividendYield": 1.09,
       "profitTrend": [
         658,
         804,
@@ -53,7 +53,7 @@
         "Equity": 7836,
         "Cash": 1553
       },
-      "marketSharePct": 4.6
+      "marketSharePct": 4.8
     },
     {
       "symbol": "ACC",
@@ -67,7 +67,7 @@
       "roe": 4.3,
       "eps": 46.9,
       "bookValue": 1100.5,
-      "dividendYield": 0.71,
+      "dividendYield": 0.72,
       "profitTrend": [
         649,
         2335,
@@ -115,7 +115,7 @@
       "sector": "Capital Goods",
       "price": 3117.5,
       "changePct": -0.42,
-      "marketCap": 29093,
+      "marketCap": 0,
       "pe": 23.5,
       "debtToEquity": 0.01,
       "roe": 15.6,
@@ -134,7 +134,7 @@
         "Equity": 8025,
         "Cash": 215
       },
-      "marketSharePct": 0.8
+      "marketSharePct": 0.0
     },
     {
       "symbol": "APLAPOLLO",
@@ -175,7 +175,7 @@
       "roe": 15.7,
       "eps": 41.7,
       "bookValue": 290.9,
-      "dividendYield": 0.1,
+      "dividendYield": 0.11,
       "profitTrend": [
         1428,
         1535,
@@ -305,10 +305,10 @@
       "price": 26900.0,
       "changePct": -0.09,
       "marketCap": 57161,
-      "pe": 34.2,
+      "pe": 34.6,
       "debtToEquity": 0.04,
       "roe": 39.9,
-      "eps": 787.4,
+      "eps": 777.8,
       "bookValue": 2009.5,
       "dividendYield": 1.95,
       "profitTrend": [
@@ -472,7 +472,7 @@
       "roe": 15.6,
       "eps": 59.9,
       "bookValue": 443.7,
-      "dividendYield": 0.41,
+      "dividendYield": 0.42,
       "profitTrend": [
         5309,
         8111,
@@ -539,7 +539,7 @@
         "Equity": 4865,
         "Cash": 253
       },
-      "marketSharePct": 1.8
+      "marketSharePct": 1.9
     },
     {
       "symbol": "ABCAPITAL",
@@ -578,9 +578,9 @@
       "pe": 0.0,
       "debtToEquity": 0.79,
       "roe": -3.4,
-      "eps": -17.8,
+      "eps": -17.9,
       "bookValue": 412.8,
-      "dividendYield": 0.19,
+      "dividendYield": 0.2,
       "profitTrend": [
         272,
         51,
@@ -605,9 +605,9 @@
       "pe": 26.0,
       "debtToEquity": 0.02,
       "roe": 26.5,
-      "eps": 33.9,
+      "eps": 33.8,
       "bookValue": 134.2,
-      "dividendYield": 2.92,
+      "dividendYield": 2.9,
       "profitTrend": [
         596,
         780,
@@ -656,10 +656,10 @@
       "price": 1576.6,
       "changePct": 0.16,
       "marketCap": 59899,
-      "pe": 41.5,
+      "pe": 39.7,
       "debtToEquity": 0.51,
       "roe": 17.3,
-      "eps": 38.0,
+      "eps": 39.7,
       "bookValue": 189.6,
       "dividendYield": 0.85,
       "profitTrend": [
@@ -674,7 +674,7 @@
         "Equity": 6055,
         "Cash": 2512
       },
-      "marketSharePct": 1.9
+      "marketSharePct": 2.1
     },
     {
       "symbol": "AEGISVOPAK",
@@ -701,7 +701,7 @@
         "Equity": 4291,
         "Cash": 302
       },
-      "marketSharePct": 1.1
+      "marketSharePct": 1.2
     },
     {
       "symbol": "AETHER",
@@ -710,10 +710,10 @@
       "price": 2084.8,
       "changePct": 3.49,
       "marketCap": 27678,
-      "pe": 111.1,
+      "pe": 115.0,
       "debtToEquity": 0.26,
       "roe": 10.1,
-      "eps": 18.8,
+      "eps": 18.1,
       "bookValue": 195.4,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -782,7 +782,7 @@
         "Equity": 3652,
         "Cash": 1207
       },
-      "marketSharePct": 0.8
+      "marketSharePct": 1.1
     },
     {
       "symbol": "AJANTPHARM",
@@ -791,12 +791,12 @@
       "price": 3312.8,
       "changePct": -0.57,
       "marketCap": 41396,
-      "pe": 33.1,
+      "pe": 32.5,
       "debtToEquity": 0.03,
       "roe": 27.5,
-      "eps": 100.0,
+      "eps": 101.8,
       "bookValue": 388.9,
-      "dividendYield": 1.92,
+      "dividendYield": 1.93,
       "profitTrend": [
         588,
         816,
@@ -877,7 +877,7 @@
       "roe": 9.9,
       "eps": 43.6,
       "bookValue": 455.9,
-      "dividendYield": 1.24,
+      "dividendYield": 1.23,
       "profitTrend": [
         731,
         934,
@@ -899,7 +899,7 @@
       "price": 6342.0,
       "changePct": -1.2,
       "marketCap": 22385,
-      "pe": 462.2,
+      "pe": 463.3,
       "debtToEquity": 0.81,
       "roe": 1.9,
       "eps": 13.7,
@@ -953,10 +953,10 @@
       "price": 2480.0,
       "changePct": -0.88,
       "marketCap": 41178,
-      "pe": 90.1,
+      "pe": 91.4,
       "debtToEquity": 0.05,
       "roe": 43.0,
-      "eps": 27.5,
+      "eps": 27.1,
       "bookValue": 77.6,
       "dividendYield": 0.3,
       "profitTrend": [
@@ -1012,7 +1012,7 @@
       "roe": 18.4,
       "eps": 12.4,
       "bookValue": 73.0,
-      "dividendYield": 1.7,
+      "dividendYield": 1.72,
       "profitTrend": [
         890,
         1126,
@@ -1061,10 +1061,10 @@
       "price": 1331.3,
       "changePct": -2.43,
       "marketCap": 15157,
-      "pe": 73.0,
+      "pe": 72.9,
       "debtToEquity": 0.36,
       "roe": 4.4,
-      "eps": 18.2,
+      "eps": 18.3,
       "bookValue": 687.1,
       "dividendYield": 0.11,
       "profitTrend": [
@@ -1093,7 +1093,7 @@
       "roe": 20.6,
       "eps": 339.4,
       "bookValue": 2034.9,
-      "dividendYield": 0.39,
+      "dividendYield": 0.4,
       "profitTrend": [
         638,
         825,
@@ -1106,7 +1106,7 @@
         "Equity": 5393,
         "Cash": 669
       },
-      "marketSharePct": 1.8
+      "marketSharePct": 1.9
     },
     {
       "symbol": "APOLLOHOSP",
@@ -1115,10 +1115,10 @@
       "price": 9457.5,
       "changePct": -0.28,
       "marketCap": 135984,
-      "pe": 60.4,
+      "pe": 60.5,
       "debtToEquity": 0.73,
       "roe": 22.5,
-      "eps": 156.6,
+      "eps": 156.4,
       "bookValue": 737.6,
       "dividendYield": 0.21,
       "profitTrend": [
@@ -1174,7 +1174,7 @@
       "roe": 20.3,
       "eps": 20.5,
       "bookValue": 109.2,
-      "dividendYield": 2.82,
+      "dividendYield": 2.73,
       "profitTrend": [
         503,
         612,
@@ -1201,7 +1201,7 @@
       "roe": 13.9,
       "eps": 21.5,
       "bookValue": 164.6,
-      "dividendYield": 0.17,
+      "dividendYield": 0.18,
       "profitTrend": [
         365,
         328,
@@ -1214,7 +1214,7 @@
         "Equity": 3932,
         "Cash": 63
       },
-      "marketSharePct": 0.9
+      "marketSharePct": 1.0
     },
     {
       "symbol": "ASHOKLEY",
@@ -1222,13 +1222,13 @@
       "sector": "Capital Goods",
       "price": 140.51,
       "changePct": -1.05,
-      "marketCap": 82534,
+      "marketCap": 0,
       "pe": 23.2,
       "debtToEquity": 3.77,
       "roe": 22.6,
       "eps": 6.1,
       "bookValue": 22.4,
-      "dividendYield": 2.46,
+      "dividendYield": 2.49,
       "profitTrend": [
         1239,
         2484,
@@ -1241,7 +1241,7 @@
         "Equity": 14242,
         "Cash": 6281
       },
-      "marketSharePct": 2.4
+      "marketSharePct": 0.0
     },
     {
       "symbol": "ASIANPAINT",
@@ -1255,7 +1255,7 @@
       "roe": 23.0,
       "eps": 50.5,
       "bookValue": 226.8,
-      "dividendYield": 1.14,
+      "dividendYield": 1.16,
       "profitTrend": [
         4106,
         5460,
@@ -1282,7 +1282,7 @@
       "roe": 8.1,
       "eps": 7.9,
       "bookValue": 94.8,
-      "dividendYield": 0.35,
+      "dividendYield": 0.34,
       "profitTrend": [
         425,
         129,
@@ -1309,7 +1309,7 @@
       "roe": 14.2,
       "eps": 21.1,
       "bookValue": 157.6,
-      "dividendYield": 0.34,
+      "dividendYield": 0.35,
       "profitTrend": [
         457,
         546,
@@ -1349,7 +1349,7 @@
         "Equity": 2573,
         "Cash": 112
       },
-      "marketSharePct": 2.6
+      "marketSharePct": 2.8
     },
     {
       "symbol": "ATUL",
@@ -1390,7 +1390,7 @@
       "roe": 10.7,
       "eps": 69.0,
       "bookValue": 684.7,
-      "dividendYield": 0.72,
+      "dividendYield": 0.73,
       "profitTrend": [
         1928,
         3173,
@@ -1412,10 +1412,10 @@
       "price": 496.9,
       "changePct": -1.02,
       "marketCap": 42198,
-      "pe": 24.2,
+      "pe": 24.6,
       "debtToEquity": 0.18,
       "roe": 10.0,
-      "eps": 20.5,
+      "eps": 20.2,
       "bookValue": 220.8,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -1444,7 +1444,7 @@
       "roe": 13.7,
       "eps": 33.8,
       "bookValue": 243.8,
-      "dividendYield": 1.25,
+      "dividendYield": 1.26,
       "profitTrend": [
         279,
         357,
@@ -1466,10 +1466,10 @@
       "price": 3430.0,
       "changePct": -1.04,
       "marketCap": 223750,
-      "pe": 72.1,
+      "pe": 71.7,
       "debtToEquity": 0.16,
       "roe": 12.7,
-      "eps": 47.6,
+      "eps": 47.8,
       "bookValue": 400.1,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -1484,7 +1484,7 @@
         "Equity": 24464,
         "Cash": 766
       },
-      "marketSharePct": 13.2
+      "marketSharePct": 13.4
     },
     {
       "symbol": "AXISBANK",
@@ -1493,10 +1493,10 @@
       "price": 1393.3,
       "changePct": -0.56,
       "marketCap": 434178,
-      "pe": 14.5,
+      "pe": 14.8,
       "debtToEquity": 0.0,
       "roe": 13.9,
-      "eps": 95.8,
+      "eps": 94.2,
       "bookValue": 742.9,
       "dividendYield": 0.07,
       "profitTrend": [
@@ -1511,7 +1511,7 @@
         "Equity": 215035,
         "Cash": 118041
       },
-      "marketSharePct": 3.9
+      "marketSharePct": 3.8
     },
     {
       "symbol": "AZAD",
@@ -1552,7 +1552,7 @@
       "roe": 5.8,
       "eps": 69.7,
       "bookValue": 344.8,
-      "dividendYield": 0.7,
+      "dividendYield": 0.72,
       "profitTrend": [
         158,
         282,
@@ -1574,12 +1574,12 @@
       "price": 276.47,
       "changePct": -2.76,
       "marketCap": 11379,
-      "pe": 15.4,
+      "pe": 15.5,
       "debtToEquity": 0.14,
       "roe": 27.2,
-      "eps": 18.0,
+      "eps": 17.8,
       "bookValue": 68.6,
-      "dividendYield": 0.88,
+      "dividendYield": 0.9,
       "profitTrend": [
         201,
         313,
@@ -1606,7 +1606,7 @@
       "roe": 38.7,
       "eps": 74.8,
       "bookValue": 224.2,
-      "dividendYield": 0.23,
+      "dividendYield": 0.24,
       "profitTrend": [
         221,
         778,
@@ -1627,13 +1627,13 @@
       "sector": "Automobile and Auto Components",
       "price": 10385.0,
       "changePct": 0.34,
-      "marketCap": 285149,
+      "marketCap": 285384,
       "pe": 22.2,
       "debtToEquity": 0.7,
       "roe": 35.6,
       "eps": 468.8,
       "bookValue": 1327.4,
-      "dividendYield": 1.45,
+      "dividendYield": 1.44,
       "profitTrend": [
         6060,
         7708,
@@ -1646,7 +1646,7 @@
         "Equity": 38832,
         "Cash": 2990
       },
-      "marketSharePct": 8.8
+      "marketSharePct": 9.4
     },
     {
       "symbol": "BAJFINANCE",
@@ -1673,7 +1673,7 @@
         "Equity": 113999,
         "Cash": 4016
       },
-      "marketSharePct": 6.1
+      "marketSharePct": 6.0
     },
     {
       "symbol": "BAJAJFINSV",
@@ -1682,10 +1682,10 @@
       "price": 1823.7,
       "changePct": -0.12,
       "marketCap": 291837,
-      "pe": 27.6,
+      "pe": 28.6,
       "debtToEquity": 2.82,
       "roe": 15.2,
-      "eps": 66.2,
+      "eps": 63.7,
       "bookValue": 524.4,
       "dividendYield": 0.07,
       "profitTrend": [
@@ -1714,7 +1714,7 @@
       "roe": 11.6,
       "eps": 834.9,
       "bookValue": 6630.3,
-      "dividendYield": 1.13,
+      "dividendYield": 1.14,
       "profitTrend": [
         4851,
         7267,
@@ -1768,7 +1768,7 @@
       "roe": 12.9,
       "eps": 73.7,
       "bookValue": 603.1,
-      "dividendYield": 0.69,
+      "dividendYield": 0.71,
       "profitTrend": [
         1057,
         1471,
@@ -1817,12 +1817,12 @@
       "price": 152.8,
       "changePct": 0.53,
       "marketCap": 24619,
-      "pe": 13.4,
+      "pe": 13.2,
       "debtToEquity": 0.0,
       "roe": 7.3,
-      "eps": 11.4,
+      "eps": 11.6,
       "bookValue": 164.3,
-      "dividendYield": 0.99,
+      "dividendYield": 0.98,
       "profitTrend": [
         2195,
         2230,
@@ -1847,9 +1847,9 @@
       "pe": 7.7,
       "debtToEquity": 0.0,
       "roe": 11.9,
-      "eps": 38.2,
+      "eps": 38.3,
       "bookValue": 338.0,
-      "dividendYield": 2.88,
+      "dividendYield": 2.89,
       "profitTrend": [
         14905,
         18767,
@@ -1862,7 +1862,7 @@
         "Equity": 165868,
         "Cash": 160823
       },
-      "marketSharePct": 1.4
+      "marketSharePct": 1.3
     },
     {
       "symbol": "BANKINDIA",
@@ -1876,7 +1876,7 @@
       "roe": 14.1,
       "eps": 27.5,
       "bookValue": 206.6,
-      "dividendYield": 2.82,
+      "dividendYield": 2.87,
       "profitTrend": [
         3838,
         6564,
@@ -1903,7 +1903,7 @@
       "roe": 23.3,
       "eps": 10.4,
       "bookValue": 48.6,
-      "dividendYield": 2.45,
+      "dividendYield": 2.49,
       "profitTrend": [
         2605,
         4072,
@@ -1930,7 +1930,7 @@
       "roe": 10.9,
       "eps": 11.7,
       "bookValue": 96.6,
-      "dividendYield": 5.82,
+      "dividendYield": 5.83,
       "profitTrend": [
         323,
         263,
@@ -1984,7 +1984,7 @@
       "roe": 18.4,
       "eps": 10.5,
       "bookValue": 60.7,
-      "dividendYield": 0.92,
+      "dividendYield": 0.94,
       "profitTrend": [
         859,
         1168,
@@ -2065,7 +2065,7 @@
       "roe": 26.7,
       "eps": 8.8,
       "bookValue": 36.0,
-      "dividendYield": 0.59,
+      "dividendYield": 0.61,
       "profitTrend": [
         2984,
         3985,
@@ -2078,7 +2078,7 @@
         "Equity": 23988,
         "Cash": 1888
       },
-      "marketSharePct": 8.7
+      "marketSharePct": 9.0
     },
     {
       "symbol": "BHARATFORG",
@@ -2092,7 +2092,7 @@
       "roe": 6.7,
       "eps": 14.3,
       "bookValue": 240.7,
-      "dividendYield": 0.45,
+      "dividendYield": 0.46,
       "profitTrend": [
         528,
         951,
@@ -2105,7 +2105,7 @@
         "Equity": 9580,
         "Cash": 848
       },
-      "marketSharePct": 2.8
+      "marketSharePct": 3.0
     },
     {
       "symbol": "BHEL",
@@ -2114,10 +2114,10 @@
       "price": 451.6,
       "changePct": -0.2,
       "marketCap": 157250,
-      "pe": 54.7,
+      "pe": 54.6,
       "debtToEquity": 0.22,
       "roe": 11.3,
-      "eps": 8.2,
+      "eps": 8.3,
       "bookValue": 76.9,
       "dividendYield": 0.31,
       "profitTrend": [
@@ -2132,7 +2132,7 @@
         "Equity": 26147,
         "Cash": 1083
       },
-      "marketSharePct": 4.5
+      "marketSharePct": 4.7
     },
     {
       "symbol": "BPCL",
@@ -2146,7 +2146,7 @@
       "roe": 16.2,
       "eps": 37.0,
       "bookValue": 237.4,
-      "dividendYield": 6.81,
+      "dividendYield": 6.85,
       "profitTrend": [
         2131,
         26859,
@@ -2159,7 +2159,7 @@
         "Equity": 100170,
         "Cash": 320
       },
-      "marketSharePct": 4.1
+      "marketSharePct": 4.4
     },
     {
       "symbol": "BHARTIARTL",
@@ -2168,12 +2168,12 @@
       "price": 1940.0,
       "changePct": -2.51,
       "marketCap": 1210453,
-      "pe": 38.9,
+      "pe": 38.2,
       "debtToEquity": 1.0,
       "roe": 21.4,
-      "eps": 49.9,
+      "eps": 50.8,
       "bookValue": 253.4,
-      "dividendYield": 1.21,
+      "dividendYield": 1.24,
       "profitTrend": [
         8346,
         7467,
@@ -2200,7 +2200,7 @@
       "roe": 29.0,
       "eps": 38.9,
       "bookValue": 146.2,
-      "dividendYield": 1.2,
+      "dividendYield": 1.23,
       "profitTrend": [
         549,
         504,
@@ -2278,7 +2278,7 @@
       "roe": 15.3,
       "eps": 21.9,
       "bookValue": 155.0,
-      "dividendYield": 2.65,
+      "dividendYield": 2.64,
       "profitTrend": [
         332,
         624,
@@ -2291,7 +2291,7 @@
         "Equity": 4113,
         "Cash": 426
       },
-      "marketSharePct": 0.3
+      "marketSharePct": 0.4
     },
     {
       "symbol": "BBOX",
@@ -2300,12 +2300,12 @@
       "price": 1021.9,
       "changePct": -5.69,
       "marketCap": 18149,
-      "pe": 73.8,
+      "pe": 73.6,
       "debtToEquity": 1.1,
       "roe": 20.9,
-      "eps": 13.8,
+      "eps": 13.9,
       "bookValue": 79.8,
-      "dividendYield": 0.09,
+      "dividendYield": 0.1,
       "profitTrend": [
         24,
         138,
@@ -2318,7 +2318,7 @@
         "Equity": 1287,
         "Cash": 528
       },
-      "marketSharePct": 0.6
+      "marketSharePct": 0.9
     },
     {
       "symbol": "BLUESTARCO",
@@ -2332,7 +2332,7 @@
       "roe": 16.2,
       "eps": 26.4,
       "bookValue": 169.7,
-      "dividendYield": 0.52,
+      "dividendYield": 0.53,
       "profitTrend": [
         400,
         415,
@@ -2359,7 +2359,7 @@
       "roe": 23.3,
       "eps": 934.7,
       "bookValue": 2599.5,
-      "dividendYield": 0.41,
+      "dividendYield": 0.47,
       "profitTrend": [
         1426,
         2491,
@@ -2372,7 +2372,7 @@
         "Equity": 14845,
         "Cash": 396
       },
-      "marketSharePct": 5.3
+      "marketSharePct": 5.6
     },
     {
       "symbol": "FIRSTCRY",
@@ -2413,7 +2413,7 @@
       "roe": 11.1,
       "eps": 22.2,
       "bookValue": 219.5,
-      "dividendYield": 0.36,
+      "dividendYield": 0.37,
       "profitTrend": [
         291,
         452,
@@ -2440,7 +2440,7 @@
       "roe": 66.7,
       "eps": 110.9,
       "bookValue": 176.4,
-      "dividendYield": 1.91,
+      "dividendYield": 1.93,
       "profitTrend": [
         2322,
         2140,
@@ -2494,7 +2494,7 @@
       "roe": 19.4,
       "eps": 34.6,
       "bookValue": 199.5,
-      "dividendYield": 0.61,
+      "dividendYield": 0.62,
       "profitTrend": [
         284,
         250,
@@ -2521,7 +2521,7 @@
       "roe": 12.2,
       "eps": 11.7,
       "bookValue": 94.3,
-      "dividendYield": 4.65,
+      "dividendYield": 4.71,
       "profitTrend": [
         1343,
         1376,
@@ -2548,7 +2548,7 @@
       "roe": 16.4,
       "eps": 8.7,
       "bookValue": 55.6,
-      "dividendYield": 0.16,
+      "dividendYield": 0.17,
       "profitTrend": [
         963,
         1427,
@@ -2561,7 +2561,7 @@
         "Equity": 7970,
         "Cash": 301
       },
-      "marketSharePct": 3.5
+      "marketSharePct": 3.6
     },
     {
       "symbol": "CIEINDIA",
@@ -2575,7 +2575,7 @@
       "roe": 0.0,
       "eps": 24.4,
       "bookValue": 204.1,
-      "dividendYield": 1.85,
+      "dividendYield": 1.82,
       "profitTrend": [
         -136,
         1125,
@@ -2588,7 +2588,7 @@
         "Equity": 7459,
         "Cash": 228
       },
-      "marketSharePct": 0.4
+      "marketSharePct": 0.5
     },
     {
       "symbol": "CRISIL",
@@ -2602,7 +2602,7 @@
       "roe": 0.0,
       "eps": 122.5,
       "bookValue": 447.3,
-      "dividendYield": 1.73,
+      "dividendYield": 1.76,
       "profitTrend": [
         564,
         658,
@@ -2615,7 +2615,7 @@
         "Equity": 3033,
         "Cash": 320
       },
-      "marketSharePct": 0.3
+      "marketSharePct": 0.2
     },
     {
       "symbol": "CANFINHOME",
@@ -2629,7 +2629,7 @@
       "roe": 19.4,
       "eps": 86.6,
       "bookValue": 481.9,
-      "dividendYield": 2.0,
+      "dividendYield": 1.98,
       "profitTrend": [
         621,
         751,
@@ -2651,10 +2651,10 @@
       "price": 123.74,
       "changePct": -0.21,
       "marketCap": 112240,
-      "pe": 5.3,
+      "pe": 5.5,
       "debtToEquity": 0.0,
       "roe": 15.1,
-      "eps": 23.2,
+      "eps": 22.5,
       "bookValue": 141.1,
       "dividendYield": 3.39,
       "profitTrend": [
@@ -2678,7 +2678,7 @@
       "price": 120.38,
       "changePct": -0.86,
       "marketCap": 11387,
-      "pe": 87.2,
+      "pe": 85.4,
       "debtToEquity": 0.15,
       "roe": 8.4,
       "eps": 1.4,
@@ -2708,7 +2708,7 @@
       "roe": 19.6,
       "eps": 90.4,
       "bookValue": 503.8,
-      "dividendYield": 0.4,
+      "dividendYield": 0.41,
       "profitTrend": [
         376,
         457,
@@ -2816,7 +2816,7 @@
       "roe": 0.0,
       "eps": 10.2,
       "bookValue": 19.3,
-      "dividendYield": 6.58,
+      "dividendYield": 6.6,
       "profitTrend": [
         815,
         864,
@@ -2829,7 +2829,7 @@
         "Equity": 1900,
         "Cash": 427
       },
-      "marketSharePct": 0.6
+      "marketSharePct": 0.7
     },
     {
       "symbol": "CEATLTD",
@@ -2843,7 +2843,7 @@
       "roe": 10.8,
       "eps": 127.9,
       "bookValue": 1230.9,
-      "dividendYield": 1.0,
+      "dividendYield": 0.99,
       "profitTrend": [
         186,
         643,
@@ -2856,7 +2856,7 @@
         "Equity": 5046,
         "Cash": 40
       },
-      "marketSharePct": 0.4
+      "marketSharePct": 0.5
     },
     {
       "symbol": "CEMPRO",
@@ -2897,7 +2897,7 @@
       "roe": 12.0,
       "eps": 5.3,
       "bookValue": 46.0,
-      "dividendYield": 2.52,
+      "dividendYield": 2.51,
       "profitTrend": [
         1679,
         2668,
@@ -2919,12 +2919,12 @@
       "price": 1368.0,
       "changePct": -0.86,
       "marketCap": 28591,
-      "pe": 56.6,
+      "pe": 57.1,
       "debtToEquity": 0.0,
       "roe": 26.4,
-      "eps": 24.2,
+      "eps": 23.9,
       "bookValue": 94.9,
-      "dividendYield": 0.92,
+      "dividendYield": 0.93,
       "profitTrend": [
         276,
         419,
@@ -2946,12 +2946,12 @@
       "price": 216.89,
       "changePct": 0.72,
       "marketCap": 0,
-      "pe": 23.0,
+      "pe": 22.0,
       "debtToEquity": 0.0,
       "roe": 0.0,
-      "eps": 9.4,
+      "eps": 9.9,
       "bookValue": 34.2,
-      "dividendYield": 0.98,
+      "dividendYield": 0.97,
       "profitTrend": [
         297,
         503,
@@ -2978,7 +2978,7 @@
       "roe": 18.1,
       "eps": 47.7,
       "bookValue": 283.4,
-      "dividendYield": 3.29,
+      "dividendYield": 3.28,
       "profitTrend": [
         1034,
         1276,
@@ -3003,9 +3003,9 @@
       "pe": 3.0,
       "debtToEquity": 0.16,
       "roe": 50.9,
-      "eps": 387.6,
+      "eps": 382.9,
       "bookValue": 912.8,
-      "dividendYield": 6.73,
+      "dividendYield": 6.81,
       "profitTrend": [
         3532,
         2745,
@@ -3054,10 +3054,10 @@
       "price": 1351.4,
       "changePct": 0.17,
       "marketCap": 25376,
-      "pe": 9.1,
+      "pe": 9.2,
       "debtToEquity": 6.1,
       "roe": 18.8,
-      "eps": 149.1,
+      "eps": 147.1,
       "bookValue": 912.0,
       "dividendYield": 0.1,
       "profitTrend": [
@@ -3086,7 +3086,7 @@
       "roe": 20.6,
       "eps": 73.0,
       "bookValue": 404.3,
-      "dividendYield": 0.12,
+      "dividendYield": 0.11,
       "profitTrend": [
         2665,
         3420,
@@ -3108,12 +3108,12 @@
       "price": 1536.6,
       "changePct": -1.78,
       "marketCap": 124141,
-      "pe": 42.9,
+      "pe": 43.7,
       "debtToEquity": 0.02,
       "roe": 8.3,
-      "eps": 35.8,
+      "eps": 35.2,
       "bookValue": 438.1,
-      "dividendYield": 0.83,
+      "dividendYield": 0.85,
       "profitTrend": [
         2802,
         4122,
@@ -3140,7 +3140,7 @@
       "roe": 14.1,
       "eps": 15.9,
       "bookValue": 113.0,
-      "dividendYield": 1.01,
+      "dividendYield": 1.02,
       "profitTrend": [
         937,
         1016,
@@ -3162,10 +3162,10 @@
       "price": 1257.4,
       "changePct": -2.51,
       "marketCap": 14788,
-      "pe": 81.3,
+      "pe": 79.2,
       "debtToEquity": 2.98,
       "roe": 4.0,
-      "eps": 15.5,
+      "eps": 15.9,
       "bookValue": 412.5,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -3194,7 +3194,7 @@
       "roe": 14.7,
       "eps": 21.9,
       "bookValue": 157.2,
-      "dividendYield": 0.99,
+      "dividendYield": 0.96,
       "profitTrend": [
         295,
         244,
@@ -3221,7 +3221,7 @@
       "roe": 28.3,
       "eps": 54.1,
       "bookValue": 206.8,
-      "dividendYield": 10.72,
+      "dividendYield": 10.71,
       "profitTrend": [
         31763,
         37402,
@@ -3234,7 +3234,7 @@
         "Equity": 119102,
         "Cash": 8620
       },
-      "marketSharePct": 7.7
+      "marketSharePct": 8.2
     },
     {
       "symbol": "COCHINSHIP",
@@ -3243,12 +3243,12 @@
       "price": 1065.0,
       "changePct": -1.39,
       "marketCap": 28018,
-      "pe": 44.3,
+      "pe": 44.7,
       "debtToEquity": 0.39,
       "roe": 10.7,
-      "eps": 24.1,
+      "eps": 23.8,
       "bookValue": 230.3,
-      "dividendYield": 1.11,
+      "dividendYield": 1.13,
       "profitTrend": [
         305,
         783,
@@ -3275,7 +3275,7 @@
       "roe": 13.3,
       "eps": 51.0,
       "bookValue": 504.6,
-      "dividendYield": 0.7,
+      "dividendYield": 0.73,
       "profitTrend": [
         694,
         808,
@@ -3288,7 +3288,7 @@
         "Equity": 9538,
         "Cash": 1094
       },
-      "marketSharePct": 3.4
+      "marketSharePct": 5.1
     },
     {
       "symbol": "COHANCE",
@@ -3329,7 +3329,7 @@
       "roe": 85.1,
       "eps": 50.1,
       "bookValue": 59.5,
-      "dividendYield": 2.97,
+      "dividendYield": 3.0,
       "profitTrend": [
         1047,
         1324,
@@ -3356,7 +3356,7 @@
       "roe": 38.2,
       "eps": 20.5,
       "bookValue": 58.1,
-      "dividendYield": 1.81,
+      "dividendYield": 1.84,
       "profitTrend": [
         285,
         354,
@@ -3378,12 +3378,12 @@
       "price": 562.9,
       "changePct": 0.98,
       "marketCap": 11778,
-      "pe": 42.1,
+      "pe": 42.2,
       "debtToEquity": 0.0,
       "roe": 14.3,
-      "eps": 13.4,
+      "eps": 13.3,
       "bookValue": 97.7,
-      "dividendYield": 0.68,
+      "dividendYield": 0.67,
       "profitTrend": [
         240,
         308,
@@ -3410,7 +3410,7 @@
       "roe": 9.3,
       "eps": 16.0,
       "bookValue": 175.5,
-      "dividendYield": 1.97,
+      "dividendYield": 1.98,
       "profitTrend": [
         1174,
         1247,
@@ -3459,10 +3459,10 @@
       "price": 13258.0,
       "changePct": -0.17,
       "marketCap": 34676,
-      "pe": 61.9,
+      "pe": 61.8,
       "debtToEquity": 0.71,
       "roe": 12.3,
-      "eps": 214.3,
+      "eps": 214.4,
       "bookValue": 2107.1,
       "dividendYield": 0.08,
       "profitTrend": [
@@ -3516,9 +3516,9 @@
       "pe": 0.0,
       "debtToEquity": 0.06,
       "roe": -4.4,
-      "eps": -2.7,
+      "eps": -2.8,
       "bookValue": 47.0,
-      "dividendYield": 1.37,
+      "dividendYield": 1.39,
       "profitTrend": [
         463,
         440,
@@ -3540,12 +3540,12 @@
       "price": 4219.7,
       "changePct": -1.84,
       "marketCap": 116970,
-      "pe": 52.2,
+      "pe": 51.9,
       "debtToEquity": 0.0,
       "roe": 27.8,
-      "eps": 80.8,
+      "eps": 81.2,
       "bookValue": 299.5,
-      "dividendYield": 1.54,
+      "dividendYield": 1.56,
       "profitTrend": [
         1228,
         1721,
@@ -3558,7 +3558,7 @@
         "Equity": 8475,
         "Cash": 500
       },
-      "marketSharePct": 3.4
+      "marketSharePct": 3.5
     },
     {
       "symbol": "CUPID",
@@ -3567,7 +3567,7 @@
       "price": 405.35,
       "changePct": -0.71,
       "marketCap": 54506,
-      "pe": 343.5,
+      "pe": 324.3,
       "debtToEquity": 0.2,
       "roe": 35.9,
       "eps": 1.2,
@@ -3599,7 +3599,7 @@
       "roe": 6.9,
       "eps": 34.0,
       "bookValue": 484.6,
-      "dividendYield": 1.58,
+      "dividendYield": 1.63,
       "profitTrend": [
         514,
         683,
@@ -3612,7 +3612,7 @@
         "Equity": 5682,
         "Cash": 1452
       },
-      "marketSharePct": 0.5
+      "marketSharePct": 0.8
     },
     {
       "symbol": "DLF",
@@ -3626,7 +3626,7 @@
       "roe": 10.3,
       "eps": 18.4,
       "bookValue": 183.9,
-      "dividendYield": 1.01,
+      "dividendYield": 1.03,
       "profitTrend": [
         2036,
         2727,
@@ -3674,13 +3674,13 @@
       "sector": "Fast Moving Consumer Goods",
       "price": 380.3,
       "changePct": -1.48,
-      "marketCap": 67468,
+      "marketCap": 67481,
       "pe": 33.4,
       "debtToEquity": 0.12,
       "roe": 17.2,
       "eps": 11.4,
       "bookValue": 64.8,
-      "dividendYield": 2.33,
+      "dividendYield": 2.37,
       "profitTrend": [
         1707,
         1843,
@@ -3702,7 +3702,7 @@
       "price": 1304.9,
       "changePct": -0.37,
       "marketCap": 24357,
-      "pe": 50.0,
+      "pe": 50.1,
       "debtToEquity": 0.57,
       "roe": 2.8,
       "eps": 26.1,
@@ -3729,10 +3729,10 @@
       "price": 5225.6,
       "changePct": 0.15,
       "marketCap": 29255,
-      "pe": 118.3,
+      "pe": 121.7,
       "debtToEquity": 0.0,
       "roe": 14.8,
-      "eps": 44.2,
+      "eps": 42.9,
       "bookValue": 304.9,
       "dividendYield": 0.19,
       "profitTrend": [
@@ -3747,7 +3747,7 @@
         "Equity": 1736,
         "Cash": 57
       },
-      "marketSharePct": 0.8
+      "marketSharePct": 0.9
     },
     {
       "symbol": "DEEPAKFERT",
@@ -3761,7 +3761,7 @@
       "roe": 15.2,
       "eps": 92.3,
       "bookValue": 600.5,
-      "dividendYield": 0.74,
+      "dividendYield": 0.75,
       "profitTrend": [
         1210,
         453,
@@ -3788,7 +3788,7 @@
       "roe": 17.6,
       "eps": 77.9,
       "bookValue": 474.8,
-      "dividendYield": 0.47,
+      "dividendYield": 0.48,
       "profitTrend": [
         852,
         811,
@@ -3810,7 +3810,7 @@
       "price": 459.15,
       "changePct": -0.4,
       "marketCap": 34437,
-      "pe": 189.0,
+      "pe": 189.7,
       "debtToEquity": 0.15,
       "roe": 1.9,
       "eps": 2.4,
@@ -3891,10 +3891,10 @@
       "price": 12384.0,
       "changePct": -0.29,
       "marketCap": 75754,
-      "pe": 43.2,
+      "pe": 44.3,
       "debtToEquity": 0.18,
       "roe": 30.6,
-      "eps": 286.5,
+      "eps": 279.3,
       "bookValue": 1153.6,
       "dividendYield": 0.08,
       "profitTrend": [
@@ -3950,7 +3950,7 @@
       "roe": 7.3,
       "eps": 33.6,
       "bookValue": 463.6,
-      "dividendYield": 0.59,
+      "dividendYield": 0.6,
       "profitTrend": [
         4507,
         5568,
@@ -3972,10 +3972,10 @@
       "price": 620.95,
       "changePct": 0.19,
       "marketCap": 11050,
-      "pe": 38.6,
+      "pe": 38.3,
       "debtToEquity": 0.16,
       "roe": 6.5,
-      "eps": 16.1,
+      "eps": 16.2,
       "bookValue": 513.7,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -3999,10 +3999,10 @@
       "price": 347.7,
       "changePct": -1.0,
       "marketCap": 21744,
-      "pe": 29.4,
+      "pe": 29.6,
       "debtToEquity": 0.05,
       "roe": 14.7,
-      "eps": 11.8,
+      "eps": 11.7,
       "bookValue": 86.8,
       "dividendYield": 0.43,
       "profitTrend": [
@@ -4026,7 +4026,7 @@
       "price": 369.92,
       "changePct": 0.0,
       "marketCap": 35064,
-      "pe": 35.9,
+      "pe": 36.1,
       "debtToEquity": 0.0,
       "roe": 0.0,
       "eps": 0.0,
@@ -4071,7 +4071,7 @@
         "Equity": 25100,
         "Cash": 234
       },
-      "marketSharePct": 7.1
+      "marketSharePct": 7.5
     },
     {
       "symbol": "ELECON",
@@ -4085,7 +4085,7 @@
       "roe": 10.3,
       "eps": 10.9,
       "bookValue": 111.7,
-      "dividendYield": 0.48,
+      "dividendYield": 0.49,
       "profitTrend": [
         238,
         356,
@@ -4107,10 +4107,10 @@
       "price": 536.75,
       "changePct": -0.85,
       "marketCap": 16921,
-      "pe": 37.3,
+      "pe": 37.0,
       "debtToEquity": 0.2,
       "roe": 20.6,
-      "eps": 14.4,
+      "eps": 14.5,
       "bookValue": 76.2,
       "dividendYield": 0.5,
       "profitTrend": [
@@ -4139,7 +4139,7 @@
       "roe": 25.5,
       "eps": 17.1,
       "bookValue": 67.0,
-      "dividendYield": 2.7,
+      "dividendYield": 2.77,
       "profitTrend": [
         640,
         724,
@@ -4161,10 +4161,10 @@
       "price": 2235.7,
       "changePct": -2.22,
       "marketCap": 42421,
-      "pe": 38.8,
+      "pe": 37.6,
       "debtToEquity": 0.33,
       "roe": 21.4,
-      "eps": 57.6,
+      "eps": 59.5,
       "bookValue": 281.7,
       "dividendYield": 0.16,
       "profitTrend": [
@@ -4233,7 +4233,7 @@
         "Equity": 6841,
         "Cash": 875
       },
-      "marketSharePct": 1.2
+      "marketSharePct": 1.3
     },
     {
       "symbol": "ENGINERSIN",
@@ -4247,7 +4247,7 @@
       "roe": 29.7,
       "eps": 16.0,
       "bookValue": 59.5,
-      "dividendYield": 1.69,
+      "dividendYield": 1.65,
       "profitTrend": [
         346,
         445,
@@ -4274,7 +4274,7 @@
       "roe": 10.7,
       "eps": 119.5,
       "bookValue": 1148.9,
-      "dividendYield": 1.34,
+      "dividendYield": 1.37,
       "profitTrend": [
         637,
         1077,
@@ -4296,10 +4296,10 @@
       "price": 407.15,
       "changePct": -0.82,
       "marketCap": 375098,
-      "pe": 768.2,
+      "pe": 740.3,
       "debtToEquity": 0.18,
       "roe": 1.6,
-      "eps": 0.5,
+      "eps": 0.6,
       "bookValue": 35.0,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -4314,7 +4314,7 @@
         "Equity": 30980,
         "Cash": 993
       },
-      "marketSharePct": 22.1
+      "marketSharePct": 22.5
     },
     {
       "symbol": "EXIDEIND",
@@ -4323,10 +4323,10 @@
       "price": 409.75,
       "changePct": 1.39,
       "marketCap": 34829,
-      "pe": 32.6,
+      "pe": 33.2,
       "debtToEquity": 0.12,
       "roe": 7.3,
-      "eps": 12.6,
+      "eps": 12.3,
       "bookValue": 163.1,
       "dividendYield": 0.49,
       "profitTrend": [
@@ -4350,7 +4350,7 @@
       "price": 375.75,
       "changePct": -0.53,
       "marketCap": 107675,
-      "pe": 329.6,
+      "pe": 335.5,
       "debtToEquity": 0.89,
       "roe": 20.8,
       "eps": 1.1,
@@ -4368,7 +4368,7 @@
         "Equity": 1438,
         "Cash": 177
       },
-      "marketSharePct": 6.3
+      "marketSharePct": 6.4
     },
     {
       "symbol": "FEDERALBNK",
@@ -4395,7 +4395,7 @@
         "Equity": 40043,
         "Cash": 34602
       },
-      "marketSharePct": 0.8
+      "marketSharePct": 0.7
     },
     {
       "symbol": "FACT",
@@ -4436,7 +4436,7 @@
       "roe": 14.9,
       "eps": 59.5,
       "bookValue": 424.1,
-      "dividendYield": 0.88,
+      "dividendYield": 0.9,
       "profitTrend": [
         504,
         652,
@@ -4449,7 +4449,7 @@
         "Equity": 6086,
         "Cash": 163
       },
-      "marketSharePct": 0.4
+      "marketSharePct": 0.5
     },
     {
       "symbol": "FSL",
@@ -4463,7 +4463,7 @@
       "roe": 15.7,
       "eps": 10.3,
       "bookValue": 70.6,
-      "dividendYield": 1.83,
+      "dividendYield": 1.88,
       "profitTrend": [
         514,
         515,
@@ -4485,12 +4485,12 @@
       "price": 349.15,
       "changePct": 1.31,
       "marketCap": 10308,
-      "pe": 9.2,
+      "pe": 9.5,
       "debtToEquity": 1.01,
       "roe": 15.2,
-      "eps": 37.8,
+      "eps": 36.7,
       "bookValue": 267.7,
-      "dividendYield": 0.58,
+      "dividendYield": 0.57,
       "profitTrend": [
         603,
         836,
@@ -4539,10 +4539,10 @@
       "price": 907.6,
       "changePct": 0.18,
       "marketCap": 68520,
-      "pe": 66.0,
+      "pe": 64.9,
       "debtToEquity": 0.29,
       "roe": 10.4,
-      "eps": 13.8,
+      "eps": 14.0,
       "bookValue": 138.9,
       "dividendYield": 0.11,
       "profitTrend": [
@@ -4566,10 +4566,10 @@
       "price": 821.45,
       "changePct": -1.67,
       "marketCap": 14327,
-      "pe": 38.6,
+      "pe": 37.8,
       "debtToEquity": 0.04,
       "roe": 13.6,
-      "eps": 21.3,
+      "eps": 21.7,
       "bookValue": 198.9,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -4584,7 +4584,7 @@
         "Equity": 3185,
         "Cash": 207
       },
-      "marketSharePct": 0.5
+      "marketSharePct": 0.7
     },
     {
       "symbol": "GAIL",
@@ -4598,7 +4598,7 @@
       "roe": 13.6,
       "eps": 19.2,
       "bookValue": 147.2,
-      "dividendYield": 3.01,
+      "dividendYield": 3.05,
       "profitTrend": [
         5616,
         9899,
@@ -4611,7 +4611,7 @@
         "Equity": 89050,
         "Cash": 959
       },
-      "marketSharePct": 3.9
+      "marketSharePct": 4.1
     },
     {
       "symbol": "GVT&D",
@@ -4625,7 +4625,7 @@
       "roe": 53.4,
       "eps": 56.4,
       "bookValue": 128.6,
-      "dividendYield": 0.24,
+      "dividendYield": 0.25,
       "profitTrend": [
         -1,
         181,
@@ -4638,7 +4638,7 @@
         "Equity": 2690,
         "Cash": 1525
       },
-      "marketSharePct": 3.0
+      "marketSharePct": 3.1
     },
     {
       "symbol": "GMRAIRPORT",
@@ -4679,7 +4679,7 @@
       "roe": 15.2,
       "eps": 21.3,
       "bookValue": 124.8,
-      "dividendYield": 0.36,
+      "dividendYield": 0.37,
       "profitTrend": [
         132,
         179,
@@ -4692,7 +4692,7 @@
         "Equity": 1369,
         "Cash": 114
       },
-      "marketSharePct": 0.8
+      "marketSharePct": 0.9
     },
     {
       "symbol": "GALLANTT",
@@ -4758,9 +4758,9 @@
       "pe": 6.2,
       "debtToEquity": 0.0,
       "roe": 9.4,
-      "eps": 51.3,
+      "eps": 51.1,
       "bookValue": 571.8,
-      "dividendYield": 4.1,
+      "dividendYield": 4.15,
       "profitTrend": [
         6907,
         6686,
@@ -4781,12 +4781,12 @@
       "price": 7347.5,
       "changePct": -0.46,
       "marketCap": 23942,
-      "pe": 35.6,
+      "pe": 35.0,
       "debtToEquity": 0.0,
       "roe": 61.1,
-      "eps": 206.1,
+      "eps": 209.8,
       "bookValue": 329.4,
-      "dividendYield": 2.44,
+      "dividendYield": 2.45,
       "profitTrend": [
         289,
         356,
@@ -4808,12 +4808,12 @@
       "price": 3362.1,
       "changePct": 0.2,
       "marketCap": 55480,
-      "pe": 44.9,
+      "pe": 44.0,
       "debtToEquity": 0.02,
       "roe": 12.2,
-      "eps": 75.0,
+      "eps": 76.5,
       "bookValue": 647.6,
-      "dividendYield": 0.6,
+      "dividendYield": 0.59,
       "profitTrend": [
         781,
         772,
@@ -4840,7 +4840,7 @@
       "roe": 63.9,
       "eps": 67.7,
       "bookValue": 111.1,
-      "dividendYield": 2.08,
+      "dividendYield": 2.07,
       "profitTrend": [
         611,
         590,
@@ -4948,7 +4948,7 @@
       "roe": 21.0,
       "eps": 80.3,
       "bookValue": 391.1,
-      "dividendYield": 2.63,
+      "dividendYield": 2.65,
       "profitTrend": [
         690,
         883,
@@ -4970,12 +4970,12 @@
       "price": 847.0,
       "changePct": -2.64,
       "marketCap": 86687,
-      "pe": 43.8,
+      "pe": 43.0,
       "debtToEquity": 0.4,
       "roe": 16.0,
-      "eps": 19.3,
+      "eps": 19.7,
       "bookValue": 123.3,
-      "dividendYield": 2.3,
+      "dividendYield": 2.36,
       "profitTrend": [
         1702,
         -561,
@@ -5029,7 +5029,7 @@
       "roe": 7.0,
       "eps": 44.8,
       "bookValue": 643.0,
-      "dividendYield": 0.55,
+      "dividendYield": 0.56,
       "profitTrend": [
         571,
         725,
@@ -5056,7 +5056,7 @@
       "roe": 13.5,
       "eps": 28.6,
       "bookValue": 260.7,
-      "dividendYield": 0.2,
+      "dividendYield": 0.21,
       "profitTrend": [
         517,
         405,
@@ -5078,12 +5078,12 @@
       "price": 783.55,
       "changePct": -1.31,
       "marketCap": 15309,
-      "pe": 65.8,
+      "pe": 66.7,
       "debtToEquity": 0.05,
       "roe": 3.8,
-      "eps": 11.9,
+      "eps": 11.7,
       "bookValue": 305.3,
-      "dividendYield": 0.88,
+      "dividendYield": 0.89,
       "profitTrend": [
         199,
         808,
@@ -5096,7 +5096,7 @@
         "Equity": 5859,
         "Cash": 22
       },
-      "marketSharePct": 0.4
+      "marketSharePct": 0.5
     },
     {
       "symbol": "GRASIM",
@@ -5137,7 +5137,7 @@
       "roe": 16.2,
       "eps": 54.6,
       "bookValue": 363.3,
-      "dividendYield": 0.57,
+      "dividendYield": 0.56,
       "profitTrend": [
         201,
         239,
@@ -5164,7 +5164,7 @@
       "roe": 26.0,
       "eps": 310.2,
       "bookValue": 1329.2,
-      "dividendYield": 3.59,
+      "dividendYield": 3.7,
       "profitTrend": [
         2575,
         2614,
@@ -5218,7 +5218,7 @@
       "roe": 9.6,
       "eps": 20.8,
       "bookValue": 223.1,
-      "dividendYield": 2.21,
+      "dividendYield": 2.06,
       "profitTrend": [
         1204,
         597,
@@ -5245,7 +5245,7 @@
       "roe": 26.2,
       "eps": 21.2,
       "bookValue": 89.8,
-      "dividendYield": 0.42,
+      "dividendYield": 0.41,
       "profitTrend": [
         99,
         281,
@@ -5272,7 +5272,7 @@
       "roe": 24.6,
       "eps": 67.6,
       "bookValue": 276.7,
-      "dividendYield": 3.37,
+      "dividendYield": 3.44,
       "profitTrend": [
         14851,
         15702,
@@ -5285,7 +5285,7 @@
         "Equity": 75165,
         "Cash": 8212
       },
-      "marketSharePct": 13.4
+      "marketSharePct": 19.7
     },
     {
       "symbol": "HDBFS",
@@ -5299,7 +5299,7 @@
       "roe": 14.3,
       "eps": 35.6,
       "bookValue": 266.6,
-      "dividendYield": 0.8,
+      "dividendYield": 0.81,
       "profitTrend": [
         1959,
         2461,
@@ -5321,12 +5321,12 @@
       "price": 2620.0,
       "changePct": -1.91,
       "marketCap": 112465,
-      "pe": 37.8,
+      "pe": 37.9,
       "debtToEquity": 0.0,
       "roe": 36.4,
       "eps": 69.2,
       "bookValue": 201.0,
-      "dividendYield": 2.02,
+      "dividendYield": 2.06,
       "profitTrend": [
         1423,
         1943,
@@ -5352,7 +5352,7 @@
       "roe": 11.0,
       "eps": 45.8,
       "bookValue": 394.8,
-      "dividendYield": 1.5,
+      "dividendYield": 1.51,
       "profitTrend": [
         49545,
         62266,
@@ -5406,7 +5406,7 @@
       "roe": 12.3,
       "eps": 13.2,
       "bookValue": 79.5,
-      "dividendYield": 1.03,
+      "dividendYield": 1.05,
       "profitTrend": [
         532,
         312,
@@ -5433,7 +5433,7 @@
       "roe": 18.7,
       "eps": 5.7,
       "bookValue": 36.9,
-      "dividendYield": 0.11,
+      "dividendYield": 0.12,
       "profitTrend": [
         301,
         330,
@@ -5460,7 +5460,7 @@
       "roe": 18.0,
       "eps": 26.5,
       "bookValue": 155.7,
-      "dividendYield": 1.16,
+      "dividendYield": 1.18,
       "profitTrend": [
         1072,
         1271,
@@ -5487,7 +5487,7 @@
       "roe": 26.9,
       "eps": 299.6,
       "bookValue": 1169.5,
-      "dividendYield": 3.52,
+      "dividendYield": 3.54,
       "profitTrend": [
         2810,
         3745,
@@ -5500,7 +5500,7 @@
         "Equity": 21611,
         "Cash": 687
       },
-      "marketSharePct": 3.2
+      "marketSharePct": 3.4
     },
     {
       "symbol": "HEXT",
@@ -5514,7 +5514,7 @@
       "roe": 20.8,
       "eps": 22.8,
       "bookValue": 118.2,
-      "dividendYield": 3.78,
+      "dividendYield": 3.82,
       "profitTrend": [
         884,
         998,
@@ -5527,7 +5527,7 @@
         "Equity": 6316,
         "Cash": 1971
       },
-      "marketSharePct": 1.0
+      "marketSharePct": 1.5
     },
     {
       "symbol": "HSCL",
@@ -5536,12 +5536,12 @@
       "price": 551.35,
       "changePct": -0.14,
       "marketCap": 27820,
-      "pe": 32.5,
+      "pe": 33.3,
       "debtToEquity": 0.22,
       "roe": 18.5,
-      "eps": 17.0,
+      "eps": 16.6,
       "bookValue": 101.8,
-      "dividendYield": 0.14,
+      "dividendYield": 0.15,
       "profitTrend": [
         216,
         411,
@@ -5590,10 +5590,10 @@
       "price": 5678.0,
       "changePct": -0.86,
       "marketCap": 379730,
-      "pe": 39.6,
+      "pe": 39.9,
       "debtToEquity": 0.0,
       "roe": 23.6,
-      "eps": 143.4,
+      "eps": 142.1,
       "bookValue": 657.8,
       "dividendYield": 0.79,
       "profitTrend": [
@@ -5608,7 +5608,7 @@
         "Equity": 41041,
         "Cash": 3768
       },
-      "marketSharePct": 10.9
+      "marketSharePct": 11.3
     },
     {
       "symbol": "HINDCOPPER",
@@ -5649,7 +5649,7 @@
       "roe": 2.6,
       "eps": 6.8,
       "bookValue": 247.7,
-      "dividendYield": 4.92,
+      "dividendYield": 4.9,
       "profitTrend": [
         -6980,
         16015,
@@ -5662,7 +5662,7 @@
         "Equity": 65556,
         "Cash": 124
       },
-      "marketSharePct": 2.7
+      "marketSharePct": 2.9
     },
     {
       "symbol": "HINDUNILVR",
@@ -5676,7 +5676,7 @@
       "roe": 21.6,
       "eps": 45.0,
       "bookValue": 207.7,
-      "dividendYield": 1.87,
+      "dividendYield": 1.93,
       "profitTrend": [
         10120,
         10277,
@@ -5698,10 +5698,10 @@
       "price": 534.4,
       "changePct": 0.27,
       "marketCap": 225801,
-      "pe": 10.8,
+      "pe": 10.7,
       "debtToEquity": 0.22,
       "roe": 95.4,
-      "eps": 49.3,
+      "eps": 50.0,
       "bookValue": 70.9,
       "dividendYield": 2.06,
       "profitTrend": [
@@ -5743,7 +5743,7 @@
         "Equity": 5176,
         "Cash": 2672
       },
-      "marketSharePct": 3.9
+      "marketSharePct": 4.1
     },
     {
       "symbol": "HOMEFIRST",
@@ -5752,12 +5752,12 @@
       "price": 963.0,
       "changePct": 6.36,
       "marketCap": 10082,
-      "pe": 16.7,
+      "pe": 16.4,
       "debtToEquity": 2.63,
       "roe": 14.3,
-      "eps": 57.6,
+      "eps": 58.8,
       "bookValue": 446.2,
-      "dividendYield": 0.57,
+      "dividendYield": 0.54,
       "profitTrend": [
         228,
         306,
@@ -5779,10 +5779,10 @@
       "price": 575.35,
       "changePct": -0.17,
       "marketCap": 18773,
-      "pe": 67.5,
+      "pe": 65.4,
       "debtToEquity": 0.09,
       "roe": 20.6,
-      "eps": 8.5,
+      "eps": 8.8,
       "bookValue": 45.5,
       "dividendYield": 0.52,
       "profitTrend": [
@@ -5811,7 +5811,7 @@
       "roe": 12.8,
       "eps": 639.4,
       "bookValue": 5272.6,
-      "dividendYield": 0.39,
+      "dividendYield": 0.4,
       "profitTrend": [
         438,
         501,
@@ -5838,7 +5838,7 @@
       "roe": 21.7,
       "eps": 22.3,
       "bookValue": 114.7,
-      "dividendYield": 3.67,
+      "dividendYield": 3.69,
       "profitTrend": [
         1701,
         2117,
@@ -5865,7 +5865,7 @@
       "roe": 24.1,
       "eps": 56.3,
       "bookValue": 250.7,
-      "dividendYield": 1.14,
+      "dividendYield": 1.15,
       "profitTrend": [
         4709,
         6060,
@@ -5878,7 +5878,7 @@
         "Equity": 20015,
         "Cash": 8712
       },
-      "marketSharePct": 4.6
+      "marketSharePct": 4.9
     },
     {
       "symbol": "ICICIBANK",
@@ -6020,10 +6020,10 @@
       "price": 80.13,
       "changePct": -1.07,
       "marketCap": 69146,
-      "pe": 23.6,
+      "pe": 23.2,
       "debtToEquity": 0.0,
       "roe": 6.3,
-      "eps": 3.4,
+      "eps": 3.5,
       "bookValue": 57.6,
       "dividendYield": 0.31,
       "profitTrend": [
@@ -6047,7 +6047,7 @@
       "price": 50.02,
       "changePct": -0.91,
       "marketCap": 13477,
-      "pe": 71.5,
+      "pe": 74.7,
       "debtToEquity": 0.15,
       "roe": 2.4,
       "eps": 0.7,
@@ -6077,9 +6077,9 @@
       "pe": 8.2,
       "debtToEquity": 4.9,
       "roe": 16.6,
-      "eps": 57.7,
+      "eps": 58.2,
       "bookValue": 362.4,
-      "dividendYield": 0.85,
+      "dividendYield": 0.84,
       "profitTrend": [
         1500,
         1764,
@@ -6133,7 +6133,7 @@
       "roe": 5.2,
       "eps": 0.9,
       "bookValue": 18.0,
-      "dividendYield": 1.26,
+      "dividendYield": 1.28,
       "profitTrend": [
         720,
         606,
@@ -6182,7 +6182,7 @@
       "price": 195.81,
       "changePct": -0.87,
       "marketCap": 40794,
-      "pe": 43.3,
+      "pe": 43.7,
       "debtToEquity": 0.01,
       "roe": 8.2,
       "eps": 4.5,
@@ -6207,12 +6207,12 @@
       "price": 296.5,
       "changePct": -2.44,
       "marketCap": 371603,
-      "pe": 19.8,
+      "pe": 19.6,
       "debtToEquity": 0.01,
       "roe": 26.8,
-      "eps": 14.9,
+      "eps": 15.1,
       "bookValue": 56.9,
-      "dividendYield": 5.26,
+      "dividendYield": 5.4,
       "profitTrend": [
         19192,
         20459,
@@ -6293,7 +6293,7 @@
       "roe": 22.5,
       "eps": 83.2,
       "bookValue": 385.2,
-      "dividendYield": 2.09,
+      "dividendYield": 2.07,
       "profitTrend": [
         284,
         334,
@@ -6315,10 +6315,10 @@
       "price": 872.6,
       "changePct": -0.27,
       "marketCap": 117536,
-      "pe": 8.9,
+      "pe": 9.0,
       "debtToEquity": 0.0,
       "roe": 16.1,
-      "eps": 98.1,
+      "eps": 97.3,
       "bookValue": 645.0,
       "dividendYield": 2.09,
       "profitTrend": [
@@ -6347,7 +6347,7 @@
       "roe": 38.6,
       "eps": 5.9,
       "bookValue": 16.4,
-      "dividendYield": 3.72,
+      "dividendYield": 3.73,
       "profitTrend": [
         306,
         351,
@@ -6387,7 +6387,7 @@
         "Equity": 13052,
         "Cash": 406
       },
-      "marketSharePct": 7.4
+      "marketSharePct": 7.5
     },
     {
       "symbol": "IOC",
@@ -6395,11 +6395,11 @@
       "sector": "Oil Gas & Consumable Fuels",
       "price": 146.69,
       "changePct": 0.38,
-      "marketCap": 207144,
-      "pe": 4.3,
+      "marketCap": 0,
+      "pe": 4.2,
       "debtToEquity": 0.58,
       "roe": 22.6,
-      "eps": 34.3,
+      "eps": 34.9,
       "bookValue": 169.3,
       "dividendYield": 2.22,
       "profitTrend": [
@@ -6414,7 +6414,7 @@
         "Equity": 219518,
         "Cash": 1833
       },
-      "marketSharePct": 6.7
+      "marketSharePct": 0.0
     },
     {
       "symbol": "IOB",
@@ -6455,7 +6455,7 @@
       "roe": 28.8,
       "eps": 16.4,
       "bookValue": 60.7,
-      "dividendYield": 2.09,
+      "dividendYield": 2.12,
       "profitTrend": [
         1006,
         1111,
@@ -6477,12 +6477,12 @@
       "price": 77.04,
       "changePct": 0.38,
       "marketCap": 100680,
-      "pe": 13.7,
+      "pe": 13.6,
       "debtToEquity": 7.15,
       "roe": 12.6,
-      "eps": 5.6,
+      "eps": 5.7,
       "bookValue": 46.4,
-      "dividendYield": 2.87,
+      "dividendYield": 2.86,
       "profitTrend": [
         6167,
         6412,
@@ -6504,12 +6504,12 @@
       "price": 115.05,
       "changePct": -1.45,
       "marketCap": 32320,
-      "pe": 16.4,
+      "pe": 16.7,
       "debtToEquity": 5.66,
       "roe": 14.4,
-      "eps": 7.0,
-      "bookValue": 51.0,
-      "dividendYield": 1.28,
+      "eps": 6.9,
+      "bookValue": 51.2,
+      "dividendYield": 1.3,
       "profitTrend": [
         865,
         1252,
@@ -6531,12 +6531,12 @@
       "price": 145.91,
       "changePct": -0.57,
       "marketCap": 20427,
-      "pe": 20.6,
+      "pe": 20.4,
       "debtToEquity": 0.01,
       "roe": 8.7,
       "eps": 7.1,
       "bookValue": 71.4,
-      "dividendYield": 3.24,
+      "dividendYield": 3.26,
       "profitTrend": [
         1640,
         1985,
@@ -6558,12 +6558,12 @@
       "price": 362.15,
       "changePct": -2.39,
       "marketCap": 95534,
-      "pe": 13.2,
+      "pe": 13.4,
       "debtToEquity": 0.56,
       "roe": 18.8,
-      "eps": 27.5,
+      "eps": 26.9,
       "bookValue": 149.6,
-      "dividendYield": 3.77,
+      "dividendYield": 3.87,
       "profitTrend": [
         2040,
         6036,
@@ -6585,10 +6585,10 @@
       "price": 1015.2,
       "changePct": 2.2,
       "marketCap": 79099,
-      "pe": 25.6,
+      "pe": 26.2,
       "debtToEquity": 0.0,
       "roe": 4.5,
-      "eps": 39.6,
+      "eps": 38.7,
       "bookValue": 871.9,
       "dividendYield": 0.15,
       "profitTrend": [
@@ -6617,7 +6617,7 @@
       "roe": 4.4,
       "eps": 27.2,
       "bookValue": 712.4,
-      "dividendYield": 0.75,
+      "dividendYield": 0.76,
       "profitTrend": [
         -107,
         575,
@@ -6630,7 +6630,7 @@
         "Equity": 37913,
         "Cash": 365
       },
-      "marketSharePct": 4.5
+      "marketSharePct": 4.6
     },
     {
       "symbol": "INFY",
@@ -6644,7 +6644,7 @@
       "roe": 30.0,
       "eps": 75.1,
       "bookValue": 240.6,
-      "dividendYield": 4.7,
+      "dividendYield": 4.8,
       "profitTrend": [
         298,
         317,
@@ -6657,7 +6657,7 @@
         "Equity": 979,
         "Cash": 234
       },
-      "marketSharePct": 15.6
+      "marketSharePct": 23.0
     },
     {
       "symbol": "INOXWIND",
@@ -6698,7 +6698,7 @@
       "roe": 11.1,
       "eps": 25.0,
       "bookValue": 239.3,
-      "dividendYield": 0.8,
+      "dividendYield": 0.83,
       "profitTrend": [
         267,
         321,
@@ -6711,7 +6711,7 @@
         "Equity": 3170,
         "Cash": 424
       },
-      "marketSharePct": 0.2
+      "marketSharePct": 0.4
     },
     {
       "symbol": "INDIGO",
@@ -6752,7 +6752,7 @@
       "roe": 0.0,
       "eps": 14.9,
       "bookValue": 40.5,
-      "dividendYield": 1.07,
+      "dividendYield": 1.1,
       "profitTrend": [
         242,
         331,
@@ -6792,7 +6792,7 @@
         "Equity": 2800,
         "Cash": 389
       },
-      "marketSharePct": 0.9
+      "marketSharePct": 1.3
     },
     {
       "symbol": "IPCALAB",
@@ -6828,10 +6828,10 @@
       "price": 4989.5,
       "changePct": -0.48,
       "marketCap": 38553,
-      "pe": 40.2,
+      "pe": 39.9,
       "debtToEquity": 1.01,
       "roe": 13.6,
-      "eps": 124.0,
+      "eps": 124.9,
       "bookValue": 950.7,
       "dividendYield": 0.4,
       "profitTrend": [
@@ -6860,7 +6860,7 @@
       "roe": 15.9,
       "eps": 9.7,
       "bookValue": 68.8,
-      "dividendYield": 0.17,
+      "dividendYield": 0.18,
       "profitTrend": [
         124,
         179,
@@ -6887,7 +6887,7 @@
       "roe": 8.6,
       "eps": 17.4,
       "bookValue": 213.4,
-      "dividendYield": 1.18,
+      "dividendYield": 1.19,
       "profitTrend": [
         262,
         786,
@@ -6912,9 +6912,9 @@
       "pe": 10.1,
       "debtToEquity": 0.99,
       "roe": 9.6,
-      "eps": 10.5,
+      "eps": 10.6,
       "bookValue": 115.3,
-      "dividendYield": 3.17,
+      "dividendYield": 3.18,
       "profitTrend": [
         597,
         410,
@@ -6936,12 +6936,12 @@
       "price": 122.28,
       "changePct": -1.17,
       "marketCap": 16540,
-      "pe": 21.4,
+      "pe": 21.9,
       "debtToEquity": 0.71,
       "roe": 11.3,
-      "eps": 5.7,
+      "eps": 5.6,
       "bookValue": 50.2,
-      "dividendYield": 0.4,
+      "dividendYield": 0.41,
       "profitTrend": [
         137,
         90,
@@ -6968,7 +6968,7 @@
       "roe": 7.8,
       "eps": 12.7,
       "bookValue": 200.5,
-      "dividendYield": 0.41,
+      "dividendYield": 0.42,
       "profitTrend": [
         1478,
         1723,
@@ -7017,10 +7017,10 @@
       "price": 1309.4,
       "changePct": 0.17,
       "marketCap": 319740,
-      "pe": 11.3,
+      "pe": 11.2,
       "debtToEquity": 0.62,
       "roe": 31.9,
-      "eps": 116.3,
+      "eps": 116.8,
       "bookValue": 464.3,
       "dividendYield": 0.54,
       "profitTrend": [
@@ -7098,10 +7098,10 @@
       "price": 137.68,
       "changePct": 3.83,
       "marketCap": 15161,
-      "pe": 6.5,
+      "pe": 6.4,
       "debtToEquity": 0.0,
       "roe": 14.5,
-      "eps": 21.2,
+      "eps": 21.4,
       "bookValue": 159.3,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -7152,10 +7152,10 @@
       "price": 699.95,
       "changePct": -0.99,
       "marketCap": 57740,
-      "pe": 17.3,
+      "pe": 17.7,
       "debtToEquity": 0.36,
       "roe": 16.9,
-      "eps": 40.4,
+      "eps": 39.5,
       "bookValue": 257.8,
       "dividendYield": 0.57,
       "profitTrend": [
@@ -7211,7 +7211,7 @@
       "roe": 1.3,
       "eps": 2.6,
       "bookValue": 194.1,
-      "dividendYield": 0.29,
+      "dividendYield": 0.3,
       "profitTrend": [
         31,
         1605,
@@ -7232,8 +7232,8 @@
       "sector": "Consumer Services",
       "price": 412.45,
       "changePct": -1.2,
-      "marketCap": 27126,
-      "pe": 72.9,
+      "marketCap": 0,
+      "pe": 73.0,
       "debtToEquity": 1.88,
       "roe": 15.9,
       "eps": 5.7,
@@ -7251,7 +7251,7 @@
         "Equity": 2292,
         "Cash": 129
       },
-      "marketSharePct": 1.6
+      "marketSharePct": 0.0
     },
     {
       "symbol": "JUBLINGREA",
@@ -7265,7 +7265,7 @@
       "roe": 11.0,
       "eps": 22.1,
       "bookValue": 210.4,
-      "dividendYield": 0.87,
+      "dividendYield": 0.75,
       "profitTrend": [
         307,
         183,
@@ -7287,7 +7287,7 @@
       "price": 195.94,
       "changePct": -0.81,
       "marketCap": 8374,
-      "pe": 52.3,
+      "pe": 51.8,
       "debtToEquity": 0.49,
       "roe": 5.3,
       "eps": 3.8,
@@ -7346,7 +7346,7 @@
       "roe": 18.0,
       "eps": 30.4,
       "bookValue": 181.8,
-      "dividendYield": 0.4,
+      "dividendYield": 0.41,
       "profitTrend": [
         814,
         805,
@@ -7368,10 +7368,10 @@
       "price": 3522.4,
       "changePct": -1.28,
       "marketCap": 33690,
-      "pe": 31.9,
+      "pe": 32.5,
       "debtToEquity": 0.05,
       "roe": 15.8,
-      "eps": 110.4,
+      "eps": 108.5,
       "bookValue": 753.4,
       "dividendYield": 0.13,
       "profitTrend": [
@@ -7400,7 +7400,7 @@
       "roe": 15.3,
       "eps": 19.5,
       "bookValue": 135.4,
-      "dividendYield": 1.36,
+      "dividendYield": 1.37,
       "profitTrend": [
         381,
         595,
@@ -7413,7 +7413,7 @@
         "Equity": 3541,
         "Cash": 1314
       },
-      "marketSharePct": 0.5
+      "marketSharePct": 0.8
     },
     {
       "symbol": "KSB",
@@ -7422,12 +7422,12 @@
       "price": 606.35,
       "changePct": -1.69,
       "marketCap": 10553,
-      "pe": 43.9,
+      "pe": 44.2,
       "debtToEquity": 0.0,
       "roe": 0.0,
-      "eps": 13.8,
+      "eps": 13.7,
       "bookValue": 97.6,
-      "dividendYield": 0.71,
+      "dividendYield": 0.73,
       "profitTrend": [
         183,
         209,
@@ -7454,7 +7454,7 @@
       "roe": 20.0,
       "eps": 37.9,
       "bookValue": 190.1,
-      "dividendYield": 1.6,
+      "dividendYield": 1.61,
       "profitTrend": [
         344,
         422,
@@ -7481,7 +7481,7 @@
       "roe": 15.2,
       "eps": 69.4,
       "bookValue": 497.1,
-      "dividendYield": 0.83,
+      "dividendYield": 0.84,
       "profitTrend": [
         441,
         510,
@@ -7530,10 +7530,10 @@
       "price": 308.4,
       "changePct": -0.61,
       "marketCap": 29812,
-      "pe": 10.1,
+      "pe": 10.0,
       "debtToEquity": 0.0,
       "roe": 21.0,
-      "eps": 30.6,
+      "eps": 31.0,
       "bookValue": 159.3,
       "dividendYield": 0.84,
       "profitTrend": [
@@ -7589,7 +7589,7 @@
       "roe": 7.2,
       "eps": 15.9,
       "bookValue": 229.4,
-      "dividendYield": 1.75,
+      "dividendYield": 1.78,
       "profitTrend": [
         176,
         347,
@@ -7611,12 +7611,12 @@
       "price": 964.35,
       "changePct": -2.89,
       "marketCap": 16677,
-      "pe": 48.0,
+      "pe": 47.1,
       "debtToEquity": 0.05,
       "roe": 22.6,
-      "eps": 20.1,
+      "eps": 20.5,
       "bookValue": 93.9,
-      "dividendYield": 1.21,
+      "dividendYield": 1.24,
       "profitTrend": [
         196,
         246,
@@ -7638,12 +7638,12 @@
       "price": 1606.4,
       "changePct": -1.03,
       "marketCap": 12756,
-      "pe": 33.9,
+      "pe": 34.0,
       "debtToEquity": 0.11,
       "roe": 15.8,
-      "eps": 47.4,
+      "eps": 47.3,
       "bookValue": 323.5,
-      "dividendYield": 0.43,
+      "dividendYield": 0.44,
       "profitTrend": [
         235,
         348,
@@ -7751,7 +7751,7 @@
       "roe": 12.3,
       "eps": 13.6,
       "bookValue": 116.8,
-      "dividendYield": 1.07,
+      "dividendYield": 1.05,
       "profitTrend": [
         1623,
         2320,
@@ -7778,7 +7778,7 @@
       "roe": 20.2,
       "eps": 127.5,
       "bookValue": 667.4,
-      "dividendYield": 1.28,
+      "dividendYield": 1.32,
       "profitTrend": [
         1212,
         1304,
@@ -7791,7 +7791,7 @@
         "Equity": 6473,
         "Cash": 1650
       },
-      "marketSharePct": 1.7
+      "marketSharePct": 2.5
     },
     {
       "symbol": "LGEINDIA",
@@ -7800,10 +7800,10 @@
       "price": 1658.6,
       "changePct": 0.27,
       "marketCap": 112581,
-      "pe": 58.5,
+      "pe": 59.4,
       "debtToEquity": 0.05,
       "roe": 24.5,
-      "eps": 28.4,
+      "eps": 27.9,
       "bookValue": 129.8,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -7829,7 +7829,7 @@
       "roe": 14.3,
       "eps": 107.2,
       "bookValue": 797.8,
-      "dividendYield": 1.85,
+      "dividendYield": 1.75,
       "profitTrend": [
         2891,
         4763,
@@ -7883,7 +7883,7 @@
       "roe": 21.0,
       "eps": 176.2,
       "bookValue": 872.7,
-      "dividendYield": 1.87,
+      "dividendYield": 1.9,
       "profitTrend": [
         4408,
         4582,
@@ -7896,7 +7896,7 @@
         "Equity": 24025,
         "Cash": 2331
       },
-      "marketSharePct": 4.3
+      "marketSharePct": 6.4
     },
     {
       "symbol": "LT",
@@ -7904,13 +7904,13 @@
       "sector": "Construction",
       "price": 4220.0,
       "changePct": -1.53,
-      "marketCap": 580624,
+      "marketCap": 580637,
       "pe": 32.5,
       "debtToEquity": 1.05,
       "roe": 17.9,
       "eps": 129.8,
       "bookValue": 821.5,
-      "dividendYield": 0.89,
+      "dividendYield": 0.9,
       "profitTrend": [
         10471,
         13059,
@@ -8002,7 +8002,7 @@
         "Equity": 8739,
         "Cash": 973
       },
-      "marketSharePct": 7.3
+      "marketSharePct": 7.4
     },
     {
       "symbol": "LICI",
@@ -8010,13 +8010,13 @@
       "sector": "Financial Services",
       "price": 401.5,
       "changePct": -0.74,
-      "marketCap": 253949,
+      "marketCap": 507897,
       "pe": 8.2,
       "debtToEquity": 0.0,
       "roe": 40.6,
       "eps": 49.1,
       "bookValue": 133.4,
-      "dividendYield": 2.47,
+      "dividendYield": 2.49,
       "profitTrend": [
         35997,
         40916,
@@ -8028,7 +8028,7 @@
         "Equity": 176605,
         "Cash": 63345
       },
-      "marketSharePct": 2.3
+      "marketSharePct": 4.5
     },
     {
       "symbol": "LINDEINDIA",
@@ -8094,9 +8094,9 @@
       "pe": 27.4,
       "debtToEquity": 0.41,
       "roe": 18.6,
-      "eps": 43.4,
+      "eps": 43.3,
       "bookValue": 253.1,
-      "dividendYield": 0.34,
+      "dividendYield": 0.36,
       "profitTrend": [
         487,
         1549,
@@ -8123,7 +8123,7 @@
       "roe": 23.9,
       "eps": 117.8,
       "bookValue": 526.1,
-      "dividendYield": 0.84,
+      "dividendYield": 0.85,
       "profitTrend": [
         430,
         1914,
@@ -8190,7 +8190,7 @@
         "Equity": 20975,
         "Cash": 305
       },
-      "marketSharePct": 1.7
+      "marketSharePct": 1.8
     },
     {
       "symbol": "MTARTECH",
@@ -8231,7 +8231,7 @@
       "roe": 10.3,
       "eps": 66.8,
       "bookValue": 666.0,
-      "dividendYield": 3.25,
+      "dividendYield": 3.22,
       "profitTrend": [
         790,
         1285,
@@ -8258,7 +8258,7 @@
       "roe": 13.8,
       "eps": 25.9,
       "bookValue": 197.7,
-      "dividendYield": 2.91,
+      "dividendYield": 2.94,
       "profitTrend": [
         2072,
         1933,
@@ -8280,12 +8280,12 @@
       "price": 3442.0,
       "changePct": -1.79,
       "marketCap": 413302,
-      "pe": 20.1,
+      "pe": 19.9,
       "debtToEquity": 1.33,
       "roe": 20.1,
-      "eps": 171.2,
+      "eps": 172.7,
       "bookValue": 875.9,
-      "dividendYield": 0.94,
+      "dividendYield": 0.96,
       "profitTrend": [
         10282,
         11269,
@@ -8298,7 +8298,7 @@
         "Equity": 93096,
         "Cash": 4292
       },
-      "marketSharePct": 12.7
+      "marketSharePct": 13.6
     },
     {
       "symbol": "MANAPPURAM",
@@ -8307,12 +8307,12 @@
       "price": 260.0,
       "changePct": 0.91,
       "marketCap": 24423,
-      "pe": 12.9,
+      "pe": 12.4,
       "debtToEquity": 3.82,
       "roe": 12.9,
-      "eps": 20.1,
-      "bookValue": 184.0,
-      "dividendYield": 1.16,
+      "eps": 20.9,
+      "bookValue": 184.1,
+      "dividendYield": 1.15,
       "profitTrend": [
         1496,
         2189,
@@ -8339,7 +8339,7 @@
       "roe": 29.1,
       "eps": 25.4,
       "bookValue": 97.3,
-      "dividendYield": 3.99,
+      "dividendYield": 4.02,
       "profitTrend": [
         2655,
         3597,
@@ -8352,7 +8352,7 @@
         "Equity": 14197,
         "Cash": 564
       },
-      "marketSharePct": 0.8
+      "marketSharePct": 0.9
     },
     {
       "symbol": "MANKIND",
@@ -8388,7 +8388,7 @@
       "price": 950.0,
       "changePct": -1.16,
       "marketCap": 123318,
-      "pe": 61.1,
+      "pe": 61.0,
       "debtToEquity": 0.24,
       "roe": 44.9,
       "eps": 15.6,
@@ -8420,7 +8420,7 @@
       "roe": 12.9,
       "eps": 427.8,
       "bookValue": 3467.1,
-      "dividendYield": 1.04,
+      "dividendYield": 1.06,
       "profitTrend": [
         8264,
         13488,
@@ -8433,7 +8433,7 @@
         "Equity": 107156,
         "Cash": 67
       },
-      "marketSharePct": 12.8
+      "marketSharePct": 13.7
     },
     {
       "symbol": "MFSL",
@@ -8501,7 +8501,7 @@
       "roe": 23.2,
       "eps": 60.8,
       "bookValue": 259.3,
-      "dividendYield": 0.9,
+      "dividendYield": 0.91,
       "profitTrend": [
         1119,
         1937,
@@ -8526,7 +8526,7 @@
       "pe": 0.0,
       "debtToEquity": 0.01,
       "roe": -36.5,
-      "eps": -2.0,
+      "eps": -2.1,
       "bookValue": 8.9,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -8541,7 +8541,7 @@
         "Equity": 4386,
         "Cash": 620
       },
-      "marketSharePct": 7.3
+      "marketSharePct": 7.4
     },
     {
       "symbol": "MINDACORP",
@@ -8568,7 +8568,7 @@
         "Equity": 2644,
         "Cash": 103
       },
-      "marketSharePct": 0.6
+      "marketSharePct": 0.7
     },
     {
       "symbol": "MSUMI",
@@ -8582,7 +8582,7 @@
       "roe": 34.4,
       "eps": 1.0,
       "bookValue": 3.3,
-      "dividendYield": 1.39,
+      "dividendYield": 1.38,
       "profitTrend": [
         487,
         638,
@@ -8609,7 +8609,7 @@
       "roe": 18.9,
       "eps": 44.0,
       "bookValue": 258.0,
-      "dividendYield": 0.46,
+      "dividendYield": 0.47,
       "profitTrend": [
         932,
         2441,
@@ -8636,7 +8636,7 @@
       "roe": 19.6,
       "eps": 104.8,
       "bookValue": 565.5,
-      "dividendYield": 2.63,
+      "dividendYield": 2.73,
       "profitTrend": [
         1638,
         1555,
@@ -8649,7 +8649,7 @@
         "Equity": 10744,
         "Cash": 1123
       },
-      "marketSharePct": 1.5
+      "marketSharePct": 2.3
     },
     {
       "symbol": "MCX",
@@ -8657,7 +8657,7 @@
       "sector": "Financial Services",
       "price": 3940.0,
       "changePct": -1.38,
-      "marketCap": 100279,
+      "marketCap": 0,
       "pe": 68.0,
       "debtToEquity": 0.0,
       "roe": 44.4,
@@ -8676,7 +8676,7 @@
         "Equity": 2848,
         "Cash": 820
       },
-      "marketSharePct": 0.9
+      "marketSharePct": 0.0
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -8688,9 +8688,9 @@
       "pe": 8.1,
       "debtToEquity": 4.01,
       "roe": 31.6,
-      "eps": 303.8,
+      "eps": 303.9,
       "bookValue": 1094.2,
-      "dividendYield": 1.22,
+      "dividendYield": 1.21,
       "profitTrend": [
         3612,
         4324,
@@ -8739,10 +8739,10 @@
       "price": 72.26,
       "changePct": -0.26,
       "marketCap": 19510,
-      "pe": 24.3,
+      "pe": 24.7,
       "debtToEquity": 0.0,
       "roe": 26.1,
-      "eps": 3.0,
+      "eps": 2.9,
       "bookValue": 11.8,
       "dividendYield": 1.38,
       "profitTrend": [
@@ -8771,7 +8771,7 @@
       "roe": 9.7,
       "eps": 11.6,
       "bookValue": 129.3,
-      "dividendYield": 1.94,
+      "dividendYield": 1.95,
       "profitTrend": [
         609,
         711,
@@ -8798,7 +8798,7 @@
       "roe": 9.6,
       "eps": 4.3,
       "bookValue": 43.5,
-      "dividendYield": 2.09,
+      "dividendYield": 2.11,
       "profitTrend": [
         3903,
         3596,
@@ -8820,12 +8820,12 @@
       "price": 219.59,
       "changePct": -1.13,
       "marketCap": 30449,
-      "pe": 7.2,
+      "pe": 7.6,
       "debtToEquity": 1.04,
       "roe": 15.8,
-      "eps": 30.6,
+      "eps": 28.7,
       "bookValue": 168.8,
-      "dividendYield": 0.79,
+      "dividendYield": 0.8,
       "profitTrend": [
         1396,
         1854,
@@ -8850,9 +8850,9 @@
       "pe": 7.7,
       "debtToEquity": 0.2,
       "roe": 21.4,
-      "eps": 8.4,
+      "eps": 8.5,
       "bookValue": 41.9,
-      "dividendYield": 5.35,
+      "dividendYield": 5.38,
       "profitTrend": [
         5601,
         5575,
@@ -8928,12 +8928,12 @@
       "price": 316.2,
       "changePct": -1.0,
       "marketCap": 306609,
-      "pe": 10.5,
+      "pe": 10.6,
       "debtToEquity": 1.26,
       "roe": 14.5,
-      "eps": 30.1,
+      "eps": 29.8,
       "bookValue": 220.2,
-      "dividendYield": 2.9,
+      "dividendYield": 2.93,
       "profitTrend": [
         16913,
         20812,
@@ -8955,10 +8955,10 @@
       "price": 1967.2,
       "changePct": -0.99,
       "marketCap": 39954,
-      "pe": 45.4,
+      "pe": 46.1,
       "debtToEquity": 1.21,
       "roe": 19.1,
-      "eps": 43.3,
+      "eps": 42.7,
       "bookValue": 246.3,
       "dividendYield": 0.23,
       "profitTrend": [
@@ -8987,7 +8987,7 @@
       "roe": 32.0,
       "eps": 39.0,
       "bookValue": 135.5,
-      "dividendYield": 4.1,
+      "dividendYield": 4.11,
       "profitTrend": [
         1435,
         1988,
@@ -9014,7 +9014,7 @@
       "roe": 11.2,
       "eps": 33.3,
       "bookValue": 327.8,
-      "dividendYield": 1.66,
+      "dividendYield": 1.63,
       "profitTrend": [
         928,
         944,
@@ -9041,7 +9041,7 @@
       "roe": 22.6,
       "eps": 177.4,
       "bookValue": 869.8,
-      "dividendYield": 0.14,
+      "dividendYield": 0.13,
       "profitTrend": [
         375,
         270,
@@ -9068,7 +9068,7 @@
       "roe": 79.9,
       "eps": 21.1,
       "bookValue": 30.0,
-      "dividendYield": 0.93,
+      "dividendYield": 0.94,
       "profitTrend": [
         2118,
         2391,
@@ -9104,7 +9104,7 @@
         "Equity": 723,
         "Cash": 366
       },
-      "marketSharePct": 0.9
+      "marketSharePct": 1.3
     },
     {
       "symbol": "NEULANDLAB",
@@ -9145,7 +9145,7 @@
       "roe": 35.3,
       "eps": 24.9,
       "bookValue": 74.6,
-      "dividendYield": 2.24,
+      "dividendYield": 2.26,
       "profitTrend": [
         723,
         1107,
@@ -9172,7 +9172,7 @@
       "roe": 27.1,
       "eps": 60.8,
       "bookValue": 248.1,
-      "dividendYield": 1.59,
+      "dividendYield": 1.6,
       "profitTrend": [
         305,
         625,
@@ -9221,12 +9221,12 @@
       "price": 1760.0,
       "changePct": -2.47,
       "marketCap": 63994,
-      "pe": 24.1,
+      "pe": 24.3,
       "debtToEquity": 0.14,
       "roe": 14.7,
-      "eps": 72.9,
+      "eps": 72.3,
       "bookValue": 525.1,
-      "dividendYield": 0.44,
+      "dividendYield": 0.45,
       "profitTrend": [
         1905,
         1927,
@@ -9253,7 +9253,7 @@
       "roe": 12.1,
       "eps": 39.5,
       "bookValue": 318.4,
-      "dividendYield": 9.75,
+      "dividendYield": 9.81,
       "profitTrend": [
         36709,
         49144,
@@ -9266,7 +9266,7 @@
         "Equity": 371768,
         "Cash": 1278
       },
-      "marketSharePct": 8.8
+      "marketSharePct": 9.5
     },
     {
       "symbol": "OIL",
@@ -9275,12 +9275,12 @@
       "price": 416.3,
       "changePct": -0.53,
       "marketCap": 67716,
-      "pe": 7.2,
+      "pe": 7.4,
       "debtToEquity": 0.59,
       "roe": 15.8,
-      "eps": 57.8,
+      "eps": 56.2,
       "bookValue": 393.2,
-      "dividendYield": 4.42,
+      "dividendYield": 4.44,
       "profitTrend": [
         8729,
         6335,
@@ -9293,7 +9293,7 @@
         "Equity": 57998,
         "Cash": 1323
       },
-      "marketSharePct": 2.2
+      "marketSharePct": 2.4
     },
     {
       "symbol": "OLAELEC",
@@ -9329,10 +9329,10 @@
       "price": 969.35,
       "changePct": -5.83,
       "marketCap": 7956,
-      "pe": 44.0,
+      "pe": 44.8,
       "debtToEquity": 0.21,
       "roe": 15.0,
-      "eps": 22.0,
+      "eps": 21.6,
       "bookValue": 158.6,
       "dividendYield": 0.06,
       "profitTrend": [
@@ -9347,7 +9347,7 @@
         "Equity": 1228,
         "Cash": 10
       },
-      "marketSharePct": 0.2
+      "marketSharePct": 0.3
     },
     {
       "symbol": "PAYTM",
@@ -9415,7 +9415,7 @@
       "roe": 47.4,
       "eps": 408.3,
       "bookValue": 882.7,
-      "dividendYield": 2.78,
+      "dividendYield": 2.89,
       "profitTrend": [
         1806,
         2219,
@@ -9428,7 +9428,7 @@
         "Equity": 7826,
         "Cash": 1482
       },
-      "marketSharePct": 2.9
+      "marketSharePct": 4.3
     },
     {
       "symbol": "POLICYBZR",
@@ -9437,10 +9437,10 @@
       "price": 1226.6,
       "changePct": 1.62,
       "marketCap": 57054,
-      "pe": 71.4,
+      "pe": 70.8,
       "debtToEquity": 0.05,
       "roe": 11.1,
-      "eps": 17.2,
+      "eps": 17.3,
       "bookValue": 168.1,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -9469,7 +9469,7 @@
       "roe": 6.8,
       "eps": 6.8,
       "bookValue": 98.0,
-      "dividendYield": 1.87,
+      "dividendYield": 1.84,
       "profitTrend": [
         442,
         491,
@@ -9523,7 +9523,7 @@
       "roe": 7.9,
       "eps": 57.9,
       "bookValue": 754.8,
-      "dividendYield": 1.16,
+      "dividendYield": 1.17,
       "profitTrend": [
         1230,
         1682,
@@ -9545,12 +9545,12 @@
       "price": 1087.0,
       "changePct": -0.27,
       "marketCap": 28368,
-      "pe": 12.1,
+      "pe": 12.4,
       "debtToEquity": 3.07,
       "roe": 12.3,
-      "eps": 90.0,
+      "eps": 88.0,
       "bookValue": 776.7,
-      "dividendYield": 0.73,
+      "dividendYield": 0.74,
       "profitTrend": [
         1046,
         1508,
@@ -9626,10 +9626,10 @@
       "price": 29500.0,
       "changePct": -0.34,
       "marketCap": 32904,
-      "pe": 43.6,
+      "pe": 42.9,
       "debtToEquity": 0.26,
       "roe": 52.4,
-      "eps": 676.8,
+      "eps": 686.9,
       "bookValue": 1352.0,
       "dividendYield": 2.03,
       "profitTrend": [
@@ -9658,7 +9658,7 @@
       "roe": 12.5,
       "eps": 8.2,
       "bookValue": 68.5,
-      "dividendYield": 1.02,
+      "dividendYield": 1.04,
       "profitTrend": [
         304,
         100,
@@ -9685,7 +9685,7 @@
       "roe": 14.7,
       "eps": 17.2,
       "bookValue": 123.6,
-      "dividendYield": 1.2,
+      "dividendYield": 1.19,
       "profitTrend": [
         886,
         765,
@@ -9712,7 +9712,7 @@
       "roe": 22.9,
       "eps": 114.3,
       "bookValue": 544.5,
-      "dividendYield": 0.58,
+      "dividendYield": 0.6,
       "profitTrend": [
         921,
         1093,
@@ -9725,7 +9725,7 @@
         "Equity": 7838,
         "Cash": 1075
       },
-      "marketSharePct": 3.5
+      "marketSharePct": 5.2
     },
     {
       "symbol": "PETRONET",
@@ -9739,7 +9739,7 @@
       "roe": 20.4,
       "eps": 30.9,
       "bookValue": 161.6,
-      "dividendYield": 2.95,
+      "dividendYield": 2.94,
       "profitTrend": [
         3326,
         3652,
@@ -9752,7 +9752,7 @@
         "Equity": 22285,
         "Cash": 1859
       },
-      "marketSharePct": 1.7
+      "marketSharePct": 1.8
     },
     {
       "symbol": "PHOENIXLTD",
@@ -9815,12 +9815,12 @@
       "price": 1581.0,
       "changePct": -1.37,
       "marketCap": 161034,
-      "pe": 60.0,
+      "pe": 59.8,
       "debtToEquity": 0.03,
       "roe": 25.7,
-      "eps": 26.3,
+      "eps": 26.5,
       "bookValue": 110.2,
-      "dividendYield": 0.72,
+      "dividendYield": 0.73,
       "profitTrend": [
         1273,
         1729,
@@ -9842,10 +9842,10 @@
       "price": 157.84,
       "changePct": -3.42,
       "marketCap": 18240,
-      "pe": 113.6,
+      "pe": 117.8,
       "debtToEquity": 0.06,
       "roe": 3.3,
-      "eps": 1.4,
+      "eps": 1.3,
       "bookValue": 51.5,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -9874,7 +9874,7 @@
       "roe": 6.5,
       "eps": 83.6,
       "bookValue": 1360.4,
-      "dividendYield": 0.6,
+      "dividendYield": 0.61,
       "profitTrend": [
         -7401,
         -1975,
@@ -9928,7 +9928,7 @@
       "roe": 10.1,
       "eps": 31.4,
       "bookValue": 322.0,
-      "dividendYield": 0.17,
+      "dividendYield": 0.18,
       "profitTrend": [
         179,
         258,
@@ -9950,10 +9950,10 @@
       "price": 7085.0,
       "changePct": -0.84,
       "marketCap": 106768,
-      "pe": 33.6,
+      "pe": 34.2,
       "debtToEquity": 0.02,
       "roe": 26.8,
-      "eps": 210.8,
+      "eps": 207.2,
       "bookValue": 868.9,
       "dividendYield": 0.66,
       "profitTrend": [
@@ -9968,7 +9968,7 @@
         "Equity": 12009,
         "Cash": 390
       },
-      "marketSharePct": 3.1
+      "marketSharePct": 3.2
     },
     {
       "symbol": "POONAWALLA",
@@ -10036,7 +10036,7 @@
       "roe": 15.7,
       "eps": 17.4,
       "bookValue": 114.9,
-      "dividendYield": 4.47,
+      "dividendYield": 4.48,
       "profitTrend": [
         15420,
         15573,
@@ -10058,10 +10058,10 @@
       "price": 703.35,
       "changePct": 0.34,
       "marketCap": 31760,
-      "pe": 17.8,
+      "pe": 17.5,
       "debtToEquity": 0.69,
       "roe": 40.1,
-      "eps": 39.6,
+      "eps": 40.2,
       "bookValue": 115.6,
       "dividendYield": 0.18,
       "profitTrend": [
@@ -10171,7 +10171,7 @@
       "roe": 15.1,
       "eps": 19.9,
       "bookValue": 140.0,
-      "dividendYield": 2.1,
+      "dividendYield": 2.11,
       "profitTrend": [
         3348,
         9107,
@@ -10198,7 +10198,7 @@
       "roe": 25.0,
       "eps": 59.4,
       "bookValue": 268.7,
-      "dividendYield": 0.83,
+      "dividendYield": 0.84,
       "profitTrend": [
         190,
         298,
@@ -10246,13 +10246,13 @@
       "sector": "Financial Services",
       "price": 279.85,
       "changePct": -0.9,
-      "marketCap": 73691,
+      "marketCap": 0,
       "pe": 4.9,
       "debtToEquity": 5.65,
       "roe": 16.9,
       "eps": 57.2,
       "bookValue": 361.6,
-      "dividendYield": 4.96,
+      "dividendYield": 5.0,
       "profitTrend": [
         11167,
         14145,
@@ -10265,7 +10265,7 @@
         "Equity": 85054,
         "Cash": 719
       },
-      "marketSharePct": 0.7
+      "marketSharePct": 0.0
     },
     {
       "symbol": "RHIM",
@@ -10277,9 +10277,9 @@
       "pe": 0.0,
       "debtToEquity": 0.12,
       "roe": -8.6,
-      "eps": -15.8,
+      "eps": -16.0,
       "bookValue": 175.8,
-      "dividendYield": 0.72,
+      "dividendYield": 0.73,
       "profitTrend": [
         -466,
         -100,
@@ -10328,10 +10328,10 @@
       "price": 4235.0,
       "changePct": -1.76,
       "marketCap": 56744,
-      "pe": 71.5,
+      "pe": 71.2,
       "debtToEquity": 0.11,
       "roe": 24.0,
-      "eps": 59.2,
+      "eps": 59.5,
       "bookValue": 273.9,
       "dividendYield": 0.21,
       "profitTrend": [
@@ -10355,7 +10355,7 @@
       "price": 183.5,
       "changePct": -0.32,
       "marketCap": 38260,
-      "pe": 42.0,
+      "pe": 41.6,
       "debtToEquity": 0.43,
       "roe": 9.3,
       "eps": 4.4,
@@ -10382,12 +10382,12 @@
       "price": 234.96,
       "changePct": -1.2,
       "marketCap": 7541,
-      "pe": 22.3,
+      "pe": 22.8,
       "debtToEquity": 0.03,
       "roe": 15.1,
-      "eps": 10.6,
+      "eps": 10.3,
       "bookValue": 73.6,
-      "dividendYield": 1.37,
+      "dividendYield": 1.38,
       "profitTrend": [
         188,
         246,
@@ -10441,7 +10441,7 @@
       "roe": 5.6,
       "eps": 10.2,
       "bookValue": 197.6,
-      "dividendYield": 0.45,
+      "dividendYield": 0.46,
       "profitTrend": [
         248,
         291,
@@ -10463,12 +10463,12 @@
       "price": 310.65,
       "changePct": -3.43,
       "marketCap": 24286,
-      "pe": 13.6,
+      "pe": 13.5,
       "debtToEquity": 0.58,
       "roe": 15.5,
-      "eps": 22.8,
+      "eps": 23.0,
       "bookValue": 137.7,
-      "dividendYield": 1.87,
+      "dividendYield": 1.93,
       "profitTrend": [
         1393,
         1219,
@@ -10493,7 +10493,7 @@
       "pe": 20.3,
       "debtToEquity": 0.44,
       "roe": 8.8,
-      "eps": 60.6,
+      "eps": 60.7,
       "bookValue": 697.9,
       "dividendYield": 0.49,
       "profitTrend": [
@@ -10508,7 +10508,7 @@
         "Equity": 904030,
         "Cash": 137327
       },
-      "marketSharePct": 54.0
+      "marketSharePct": 57.9
     },
     {
       "symbol": "RPOWER",
@@ -10573,7 +10573,7 @@
       "roe": 16.3,
       "eps": 27.4,
       "bookValue": 180.4,
-      "dividendYield": 0.47,
+      "dividendYield": 0.46,
       "profitTrend": [
         2258,
         2408,
@@ -10600,7 +10600,7 @@
       "roe": 13.7,
       "eps": 26.5,
       "bookValue": 204.6,
-      "dividendYield": 0.15,
+      "dividendYield": 0.16,
       "profitTrend": [
         1721,
         1894,
@@ -10612,7 +10612,7 @@
         "Equity": 19086,
         "Cash": 3188
       },
-      "marketSharePct": 1.6
+      "marketSharePct": 1.5
     },
     {
       "symbol": "SJVN",
@@ -10626,7 +10626,7 @@
       "roe": 6.7,
       "eps": 2.5,
       "bookValue": 38.3,
-      "dividendYield": 2.22,
+      "dividendYield": 2.41,
       "profitTrend": [
         1359,
         911,
@@ -10666,7 +10666,7 @@
         "Equity": 2901,
         "Cash": 105
       },
-      "marketSharePct": 0.6
+      "marketSharePct": 0.7
     },
     {
       "symbol": "SRF",
@@ -10680,7 +10680,7 @@
       "roe": 16.0,
       "eps": 77.0,
       "bookValue": 516.4,
-      "dividendYield": 0.4,
+      "dividendYield": 0.41,
       "profitTrend": [
         2162,
         1336,
@@ -10707,7 +10707,7 @@
       "roe": 10.7,
       "eps": 2.2,
       "bookValue": 22.0,
-      "dividendYield": 0.7,
+      "dividendYield": 0.74,
       "profitTrend": [
         144,
         228,
@@ -10720,7 +10720,7 @@
         "Equity": 9659,
         "Cash": 358
       },
-      "marketSharePct": 0.7
+      "marketSharePct": 1.0
     },
     {
       "symbol": "SAILIFE",
@@ -10729,10 +10729,10 @@
       "price": 2250.6,
       "changePct": 1.47,
       "marketCap": 47844,
-      "pe": 129.0,
+      "pe": 128.0,
       "debtToEquity": 0.23,
       "roe": 15.2,
-      "eps": 17.4,
+      "eps": 17.6,
       "bookValue": 126.6,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -10801,7 +10801,7 @@
         "Equity": 40980,
         "Cash": 7428
       },
-      "marketSharePct": 5.4
+      "marketSharePct": 5.7
     },
     {
       "symbol": "SANSERA",
@@ -10828,7 +10828,7 @@
         "Equity": 3087,
         "Cash": 104
       },
-      "marketSharePct": 1.0
+      "marketSharePct": 1.1
     },
     {
       "symbol": "SARDAEN",
@@ -10864,12 +10864,12 @@
       "price": 3691.7,
       "changePct": -1.22,
       "marketCap": 57703,
-      "pe": 45.2,
+      "pe": 44.5,
       "debtToEquity": 0.01,
       "roe": 0.0,
-      "eps": 81.7,
+      "eps": 83.0,
       "bookValue": 392.5,
-      "dividendYield": 0.94,
+      "dividendYield": 0.95,
       "profitTrend": [
         879,
         899,
@@ -10882,7 +10882,7 @@
         "Equity": 6048,
         "Cash": 964
       },
-      "marketSharePct": 1.8
+      "marketSharePct": 1.9
     },
     {
       "symbol": "SCHNEIDER",
@@ -10891,10 +10891,10 @@
       "price": 1044.1,
       "changePct": -0.52,
       "marketCap": 24965,
-      "pe": 156.8,
+      "pe": 152.2,
       "debtToEquity": 0.68,
       "roe": 21.8,
-      "eps": 6.7,
+      "eps": 6.9,
       "bookValue": 34.2,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -10923,7 +10923,7 @@
       "roe": 21.3,
       "eps": 43.1,
       "bookValue": 221.2,
-      "dividendYield": 3.89,
+      "dividendYield": 3.9,
       "profitTrend": [
         870,
         679,
@@ -10948,9 +10948,9 @@
       "pe": 50.1,
       "debtToEquity": 0.09,
       "roe": 6.9,
-      "eps": 438.9,
+      "eps": 438.8,
       "bookValue": 6613.2,
-      "dividendYield": 0.63,
+      "dividendYield": 0.64,
       "profitTrend": [
         1271,
         2396,
@@ -10999,10 +10999,10 @@
       "price": 1258.0,
       "changePct": -0.13,
       "marketCap": 35021,
-      "pe": 25.5,
+      "pe": 25.8,
       "debtToEquity": 0.1,
       "roe": 10.9,
-      "eps": 49.3,
+      "eps": 48.8,
       "bookValue": 459.6,
       "dividendYield": 0.36,
       "profitTrend": [
@@ -11026,10 +11026,10 @@
       "price": 3320.2,
       "changePct": -1.8,
       "marketCap": 118239,
-      "pe": 66.4,
+      "pe": 66.6,
       "debtToEquity": 0.05,
       "roe": 34.4,
-      "eps": 50.0,
+      "eps": 49.8,
       "bookValue": 167.7,
       "dividendYield": 0.12,
       "profitTrend": [
@@ -11042,7 +11042,7 @@
         "Equity": 4381,
         "Cash": 132
       },
-      "marketSharePct": 3.4
+      "marketSharePct": 3.5
     },
     {
       "symbol": "SIEMENS",
@@ -11051,10 +11051,10 @@
       "price": 3725.0,
       "changePct": -1.39,
       "marketCap": 132655,
-      "pe": 91.3,
+      "pe": 90.1,
       "debtToEquity": 0.02,
       "roe": 0.0,
-      "eps": 40.8,
+      "eps": 41.3,
       "bookValue": 444.3,
       "dividendYield": 0.48,
       "profitTrend": [
@@ -11069,7 +11069,7 @@
         "Equity": 13228,
         "Cash": 2150
       },
-      "marketSharePct": 3.8
+      "marketSharePct": 3.9
     },
     {
       "symbol": "SIGNATURE",
@@ -11110,7 +11110,7 @@
       "roe": 4.1,
       "eps": 17.9,
       "bookValue": 442.5,
-      "dividendYield": 0.49,
+      "dividendYield": 0.5,
       "profitTrend": [
         104,
         49,
@@ -11132,10 +11132,10 @@
       "price": 19440.0,
       "changePct": -0.72,
       "marketCap": 175913,
-      "pe": 77.9,
+      "pe": 77.0,
       "debtToEquity": 0.22,
       "roe": 35.1,
-      "eps": 249.5,
+      "eps": 252.6,
       "bookValue": 848.0,
       "dividendYield": 0.06,
       "profitTrend": [
@@ -11177,7 +11177,7 @@
         "Equity": 5983,
         "Cash": 151
       },
-      "marketSharePct": 1.9
+      "marketSharePct": 2.0
     },
     {
       "symbol": "STARHEALTH",
@@ -11186,11 +11186,11 @@
       "price": 639.75,
       "changePct": 0.61,
       "marketCap": 37643,
-      "pe": 35.8,
+      "pe": 36.2,
       "debtToEquity": 0.01,
       "roe": 11.5,
-      "eps": 17.9,
-      "bookValue": 177.3,
+      "eps": 17.7,
+      "bookValue": 143.5,
       "dividendYield": 0.0,
       "profitTrend": [
         619,
@@ -11231,7 +11231,7 @@
         "Equity": 596131,
         "Cash": 667113
       },
-      "marketSharePct": 9.0
+      "marketSharePct": 8.9
     },
     {
       "symbol": "SAIL",
@@ -11240,10 +11240,10 @@
       "price": 153.25,
       "changePct": -0.16,
       "marketCap": 63300,
-      "pe": 11.1,
+      "pe": 11.3,
       "debtToEquity": 0.5,
       "roe": 9.3,
-      "eps": 13.8,
+      "eps": 13.6,
       "bookValue": 151.4,
       "dividendYield": 1.53,
       "profitTrend": [
@@ -11299,7 +11299,7 @@
       "roe": 16.2,
       "eps": 11.2,
       "bookValue": 73.8,
-      "dividendYield": 0.37,
+      "dividendYield": 0.38,
       "profitTrend": [
         502,
         370,
@@ -11321,12 +11321,12 @@
       "price": 2130.5,
       "changePct": -1.09,
       "marketCap": 511178,
-      "pe": 46.8,
+      "pe": 46.6,
       "debtToEquity": 0.04,
       "roe": 13.1,
-      "eps": 45.5,
+      "eps": 45.7,
       "bookValue": 372.6,
-      "dividendYield": 0.74,
+      "dividendYield": 0.75,
       "profitTrend": [
         8474,
         9576,
@@ -11348,12 +11348,12 @@
       "price": 553.4,
       "changePct": -0.98,
       "marketCap": 21809,
-      "pe": 14.3,
+      "pe": 14.2,
       "debtToEquity": 0.01,
       "roe": 11.9,
-      "eps": 38.7,
+      "eps": 39.1,
       "bookValue": 341.7,
-      "dividendYield": 2.68,
+      "dividendYield": 2.71,
       "profitTrend": [
         1706,
         1925,
@@ -11375,12 +11375,12 @@
       "price": 4050.4,
       "changePct": -2.0,
       "marketCap": 44643,
-      "pe": 20.0,
+      "pe": 19.6,
       "debtToEquity": 4.14,
       "roe": 14.4,
-      "eps": 202.5,
+      "eps": 206.9,
       "bookValue": 1457.1,
-      "dividendYield": 0.97,
+      "dividendYield": 0.99,
       "profitTrend": [
         1328,
         1436,
@@ -11407,7 +11407,7 @@
       "roe": 18.7,
       "eps": 88.5,
       "bookValue": 503.3,
-      "dividendYield": 1.25,
+      "dividendYield": 1.28,
       "profitTrend": [
         865,
         1070,
@@ -11447,7 +11447,7 @@
         "Equity": 9464,
         "Cash": 631
       },
-      "marketSharePct": 1.2
+      "marketSharePct": 1.3
     },
     {
       "symbol": "SWANCORP",
@@ -11537,10 +11537,10 @@
       "price": 1683.0,
       "changePct": -0.88,
       "marketCap": 32419,
-      "pe": 76.9,
+      "pe": 76.2,
       "debtToEquity": 0.24,
       "roe": 14.9,
-      "eps": 21.9,
+      "eps": 22.1,
       "bookValue": 157.7,
       "dividendYield": 0.09,
       "profitTrend": [
@@ -11555,7 +11555,7 @@
         "Equity": 2862,
         "Cash": 192
       },
-      "marketSharePct": 0.9
+      "marketSharePct": 1.0
     },
     {
       "symbol": "TBOTEK",
@@ -11564,10 +11564,10 @@
       "price": 1476.4,
       "changePct": -2.21,
       "marketCap": 15801,
-      "pe": 56.9,
+      "pe": 58.5,
       "debtToEquity": 0.39,
       "roe": 17.5,
-      "eps": 26.0,
+      "eps": 25.2,
       "bookValue": 161.9,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -11591,12 +11591,12 @@
       "price": 621.7,
       "changePct": -2.12,
       "marketCap": 19984,
-      "pe": 57.4,
+      "pe": 56.2,
       "debtToEquity": 0.0,
       "roe": 29.4,
-      "eps": 10.8,
+      "eps": 11.1,
       "bookValue": 42.7,
-      "dividendYield": 0.2,
+      "dividendYield": 0.21,
       "profitTrend": [
         97,
         118,
@@ -11617,7 +11617,7 @@
       "sector": "Automobile and Auto Components",
       "price": 4240.0,
       "changePct": -0.99,
-      "marketCap": 201496,
+      "marketCap": 0,
       "pe": 52.6,
       "debtToEquity": 3.21,
       "roe": 37.2,
@@ -11636,7 +11636,7 @@
         "Equity": 9564,
         "Cash": 3926
       },
-      "marketSharePct": 6.2
+      "marketSharePct": 0.0
     },
     {
       "symbol": "TATACAP",
@@ -11645,10 +11645,10 @@
       "price": 337.0,
       "changePct": 0.51,
       "marketCap": 142103,
-      "pe": 23.7,
+      "pe": 24.0,
       "debtToEquity": 5.18,
       "roe": 14.1,
-      "eps": 14.2,
+      "eps": 14.1,
       "bookValue": 115.4,
       "dividendYield": 0.17,
       "profitTrend": [
@@ -11672,9 +11672,9 @@
       "pe": 0.0,
       "debtToEquity": 0.34,
       "roe": -9.4,
-      "eps": -93.5,
+      "eps": -92.8,
       "bookValue": 860.7,
-      "dividendYield": 1.7,
+      "dividendYield": 1.72,
       "profitTrend": [
         2317,
         268,
@@ -11701,7 +11701,7 @@
       "roe": 33.8,
       "eps": 38.7,
       "bookValue": 119.3,
-      "dividendYield": 1.03,
+      "dividendYield": 1.02,
       "profitTrend": [
         1796,
         968,
@@ -11722,13 +11722,13 @@
       "sector": "Information Technology",
       "price": 2474.9,
       "changePct": -1.0,
-      "marketCap": 895440,
+      "marketCap": 0,
       "pe": 17.3,
       "debtToEquity": 0.1,
       "roe": 45.6,
       "eps": 142.7,
       "bookValue": 328.9,
-      "dividendYield": 1.92,
+      "dividendYield": 1.94,
       "profitTrend": [
         42147,
         45908,
@@ -11741,7 +11741,7 @@
         "Equity": 107240,
         "Cash": 6405
       },
-      "marketSharePct": 31.9
+      "marketSharePct": 0.0
     },
     {
       "symbol": "TATACONSUM",
@@ -11755,7 +11755,7 @@
       "roe": 7.6,
       "eps": 17.2,
       "bookValue": 223.7,
-      "dividendYield": 0.86,
+      "dividendYield": 0.88,
       "profitTrend": [
         1204,
         1150,
@@ -11782,7 +11782,7 @@
       "roe": 23.9,
       "eps": 107.4,
       "bookValue": 467.6,
-      "dividendYield": 1.99,
+      "dividendYield": 2.01,
       "profitTrend": [
         755,
         792,
@@ -11795,7 +11795,7 @@
         "Equity": 3041,
         "Cash": 194
       },
-      "marketSharePct": 0.8
+      "marketSharePct": 1.2
     },
     {
       "symbol": "TATAINVEST",
@@ -11831,12 +11831,12 @@
       "price": 401.1,
       "changePct": -1.61,
       "marketCap": 147719,
-      "pe": 23.0,
+      "pe": 23.4,
       "debtToEquity": 0.25,
       "roe": 0.0,
-      "eps": 17.4,
+      "eps": 17.1,
       "bookValue": 41.5,
-      "dividendYield": 0.98,
+      "dividendYield": 1.0,
       "profitTrend": [
         32045,
         3195,
@@ -11848,7 +11848,7 @@
         "Equity": 12734,
         "Cash": 6899
       },
-      "marketSharePct": 4.2
+      "marketSharePct": 4.4
     },
     {
       "symbol": "TMPV",
@@ -11862,7 +11862,7 @@
       "roe": -1.9,
       "eps": -6.7,
       "bookValue": 285.5,
-      "dividendYield": 1.19,
+      "dividendYield": 1.2,
       "profitTrend": [
         2414,
         31399,
@@ -11875,7 +11875,7 @@
         "Equity": 112068,
         "Cash": 22880
       },
-      "marketSharePct": 2.8
+      "marketSharePct": 3.0
     },
     {
       "symbol": "TATAPOWER",
@@ -11889,7 +11889,7 @@
       "roe": 12.0,
       "eps": 13.4,
       "bookValue": 129.7,
-      "dividendYield": 0.78,
+      "dividendYield": 0.79,
       "profitTrend": [
         3336,
         3696,
@@ -11911,12 +11911,12 @@
       "price": 158.41,
       "changePct": -0.57,
       "marketCap": 197566,
-      "pe": 17.0,
+      "pe": 16.7,
       "debtToEquity": 0.97,
       "roe": 11.7,
-      "eps": 9.3,
+      "eps": 9.5,
       "bookValue": 83.2,
-      "dividendYield": 2.51,
+      "dividendYield": 2.53,
       "profitTrend": [
         8760,
         -4437,
@@ -11938,12 +11938,12 @@
       "price": 654.45,
       "changePct": -0.39,
       "marketCap": 26574,
-      "pe": 47.9,
+      "pe": 47.2,
       "debtToEquity": 0.29,
       "roe": 15.2,
-      "eps": 13.7,
+      "eps": 13.9,
       "bookValue": 94.3,
-      "dividendYield": 1.27,
+      "dividendYield": 1.28,
       "profitTrend": [
         624,
         679,
@@ -11956,7 +11956,7 @@
         "Equity": 3923,
         "Cash": 682
       },
-      "marketSharePct": 0.9
+      "marketSharePct": 1.4
     },
     {
       "symbol": "TTML",
@@ -11992,12 +11992,12 @@
       "price": 890.7,
       "changePct": -3.61,
       "marketCap": 166300,
-      "pe": 28.8,
+      "pe": 28.6,
       "debtToEquity": 0.07,
       "roe": 19.2,
-      "eps": 31.0,
+      "eps": 31.1,
       "bookValue": 167.5,
-      "dividendYield": 2.76,
+      "dividendYield": 2.86,
       "profitTrend": [
         4831,
         2358,
@@ -12010,7 +12010,7 @@
         "Equity": 29615,
         "Cash": 5046
       },
-      "marketSharePct": 5.9
+      "marketSharePct": 8.7
     },
     {
       "symbol": "TECHNOE",
@@ -12024,7 +12024,7 @@
       "roe": 11.8,
       "eps": 41.8,
       "bookValue": 372.7,
-      "dividendYield": 0.74,
+      "dividendYield": 0.76,
       "profitTrend": [
         187,
         268,
@@ -12051,7 +12051,7 @@
       "roe": -4.3,
       "eps": -9.3,
       "bookValue": 426.3,
-      "dividendYield": 0.14,
+      "dividendYield": 0.15,
       "profitTrend": [
         184,
         194,
@@ -12076,7 +12076,7 @@
       "pe": 0.0,
       "debtToEquity": 1.97,
       "roe": -27.9,
-      "eps": -45.6,
+      "eps": -46.0,
       "bookValue": 141.9,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -12157,9 +12157,9 @@
       "pe": 0.0,
       "debtToEquity": 0.0,
       "roe": -1.2,
-      "eps": -3.2,
+      "eps": -3.3,
       "bookValue": 253.8,
-      "dividendYield": 1.09,
+      "dividendYield": 1.1,
       "profitTrend": [
         1048,
         1116,
@@ -12180,10 +12180,10 @@
       "price": 709.25,
       "changePct": -0.85,
       "marketCap": 16759,
-      "pe": 28.0,
+      "pe": 27.6,
       "debtToEquity": 0.49,
       "roe": 7.8,
-      "eps": 25.3,
+      "eps": 25.7,
       "bookValue": 342.8,
       "dividendYield": 0.35,
       "profitTrend": [
@@ -12347,7 +12347,7 @@
       "roe": 12.1,
       "eps": 48.0,
       "bookValue": 417.1,
-      "dividendYield": 1.75,
+      "dividendYield": 1.74,
       "profitTrend": [
         2117,
         1833,
@@ -12396,10 +12396,10 @@
       "price": 3211.0,
       "changePct": 0.23,
       "marketCap": 171221,
-      "pe": 91.0,
+      "pe": 90.6,
       "debtToEquity": 0.29,
       "roe": 27.1,
-      "eps": 35.3,
+      "eps": 35.4,
       "bookValue": 145.8,
       "dividendYield": 0.12,
       "profitTrend": [
@@ -12414,7 +12414,7 @@
         "Equity": 6985,
         "Cash": 281
       },
-      "marketSharePct": 10.1
+      "marketSharePct": 10.3
     },
     {
       "symbol": "TRIDENT",
@@ -12428,7 +12428,7 @@
       "roe": 10.1,
       "eps": 0.9,
       "bookValue": 9.4,
-      "dividendYield": 2.03,
+      "dividendYield": 2.04,
       "profitTrend": [
         441,
         350,
@@ -12455,7 +12455,7 @@
       "roe": 21.3,
       "eps": 9.4,
       "bookValue": 47.2,
-      "dividendYield": 0.82,
+      "dividendYield": 0.81,
       "profitTrend": [
         193,
         269,
@@ -12477,12 +12477,12 @@
       "price": 1985.7,
       "changePct": -1.41,
       "marketCap": 38438,
-      "pe": 57.6,
+      "pe": 58.9,
       "debtToEquity": 0.06,
       "roe": 9.3,
-      "eps": 34.5,
+      "eps": 33.7,
       "bookValue": 419.1,
-      "dividendYield": 0.17,
+      "dividendYield": 0.18,
       "profitTrend": [
         956,
         1206,
@@ -12495,7 +12495,7 @@
         "Equity": 7751,
         "Cash": 532
       },
-      "marketSharePct": 1.2
+      "marketSharePct": 1.3
     },
     {
       "symbol": "UCOBANK",
@@ -12530,7 +12530,7 @@
       "sector": "Automobile and Auto Components",
       "price": 1335.0,
       "changePct": -0.46,
-      "marketCap": 77090,
+      "marketCap": 77092,
       "pe": 58.5,
       "debtToEquity": 0.37,
       "roe": 19.4,
@@ -12549,7 +12549,7 @@
         "Equity": 6830,
         "Cash": 277
       },
-      "marketSharePct": 2.4
+      "marketSharePct": 2.5
     },
     {
       "symbol": "UPL",
@@ -12563,7 +12563,7 @@
       "roe": 5.5,
       "eps": 22.7,
       "bookValue": 412.8,
-      "dividendYield": 1.23,
+      "dividendYield": 1.24,
       "profitTrend": [
         3570,
         -1200,
@@ -12590,7 +12590,7 @@
       "roe": 11.0,
       "eps": 37.3,
       "bookValue": 343.2,
-      "dividendYield": 4.91,
+      "dividendYield": 4.96,
       "profitTrend": [
         437,
         766,
@@ -12617,7 +12617,7 @@
       "roe": 11.5,
       "eps": 295.7,
       "bookValue": 2501.6,
-      "dividendYield": 2.01,
+      "dividendYield": 2.03,
       "profitTrend": [
         5064,
         7005,
@@ -12644,7 +12644,7 @@
       "roe": 16.3,
       "eps": 28.8,
       "bookValue": 186.9,
-      "dividendYield": 2.54,
+      "dividendYield": 2.55,
       "profitTrend": [
         8512,
         13797,
@@ -12671,7 +12671,7 @@
       "roe": 10.9,
       "eps": 18.3,
       "bookValue": 172.6,
-      "dividendYield": 0.8,
+      "dividendYield": 0.82,
       "profitTrend": [
         304,
         410,
@@ -12698,7 +12698,7 @@
       "roe": 19.2,
       "eps": 23.7,
       "bookValue": 127.7,
-      "dividendYield": 1.22,
+      "dividendYield": 1.27,
       "profitTrend": [
         1137,
         1408,
@@ -12723,7 +12723,7 @@
       "pe": 0.0,
       "debtToEquity": 0.07,
       "roe": -21.5,
-      "eps": -3.0,
+      "eps": -3.1,
       "bookValue": 13.0,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -12738,7 +12738,7 @@
         "Equity": 2144,
         "Cash": 120
       },
-      "marketSharePct": 1.9
+      "marketSharePct": 2.0
     },
     {
       "symbol": "USHAMART",
@@ -12751,8 +12751,8 @@
       "debtToEquity": 0.08,
       "roe": 16.7,
       "eps": 17.7,
-      "bookValue": 108.5,
-      "dividendYield": 0.86,
+      "bookValue": 113.7,
+      "dividendYield": 0.88,
       "profitTrend": [
         350,
         424,
@@ -12801,12 +12801,12 @@
       "price": 418.2,
       "changePct": -1.25,
       "marketCap": 141458,
-      "pe": 143.7,
+      "pe": 144.7,
       "debtToEquity": 0.16,
       "roe": 0.0,
       "eps": 2.9,
       "bookValue": 64.4,
-      "dividendYield": 0.47,
+      "dividendYield": 0.48,
       "profitTrend": [
         1497,
         2056,
@@ -12828,12 +12828,12 @@
       "price": 349.85,
       "changePct": -1.07,
       "marketCap": 136587,
-      "pe": 21.6,
+      "pe": 20.6,
       "debtToEquity": 1.05,
       "roe": 0.0,
-      "eps": 16.2,
+      "eps": 17.0,
       "bookValue": 58.9,
-      "dividendYield": 4.52,
+      "dividendYield": 4.57,
       "profitTrend": [
         0,
         0,
@@ -12879,12 +12879,12 @@
       "price": 222.0,
       "changePct": -0.36,
       "marketCap": 86687,
-      "pe": 7.8,
+      "pe": 7.6,
       "debtToEquity": 1.34,
       "roe": 48.2,
-      "eps": 28.5,
+      "eps": 29.1,
       "bookValue": 32.7,
-      "dividendYield": 7.18,
+      "dividendYield": 7.21,
       "profitTrend": [
         10574,
         4239,
@@ -12906,10 +12906,10 @@
       "price": 23.52,
       "changePct": -2.53,
       "marketCap": 9183,
-      "pe": 14.4,
+      "pe": 13.8,
       "debtToEquity": 0.15,
       "roe": 0.0,
-      "eps": 1.6,
+      "eps": 1.7,
       "bookValue": 47.1,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -12965,7 +12965,7 @@
       "roe": 21.2,
       "eps": 19.8,
       "bookValue": 102.8,
-      "dividendYield": 0.13,
+      "dividendYield": 0.12,
       "profitTrend": [
         85,
         119,
@@ -13046,7 +13046,7 @@
       "roe": 7.0,
       "eps": 14.1,
       "bookValue": 203.8,
-      "dividendYield": 0.34,
+      "dividendYield": 0.36,
       "profitTrend": [
         135,
         252,
@@ -13068,10 +13068,10 @@
       "price": 1924.0,
       "changePct": -0.27,
       "marketCap": 55344,
-      "pe": 15.0,
+      "pe": 15.3,
       "debtToEquity": 0.31,
       "roe": 26.7,
-      "eps": 128.2,
+      "eps": 126.0,
       "bookValue": 556.8,
       "dividendYield": 0.21,
       "profitTrend": [
@@ -13113,7 +13113,7 @@
         "Equity": 9156,
         "Cash": 1513
       },
-      "marketSharePct": 1.7
+      "marketSharePct": 1.8
     },
     {
       "symbol": "WELSPUNLIV",
@@ -13122,10 +13122,10 @@
       "price": 266.9,
       "changePct": -2.11,
       "marketCap": 25127,
-      "pe": 58.7,
+      "pe": 58.0,
       "debtToEquity": 0.47,
       "roe": 8.8,
-      "eps": 4.5,
+      "eps": 4.6,
       "bookValue": 53.9,
       "dividendYield": 0.04,
       "profitTrend": [
@@ -13181,7 +13181,7 @@
       "roe": 15.9,
       "eps": 12.7,
       "bookValue": 80.3,
-      "dividendYield": 4.28,
+      "dividendYield": 4.39,
       "profitTrend": [
         11350,
         11045,
@@ -13194,7 +13194,7 @@
         "Equity": 88537,
         "Cash": 10556
       },
-      "marketSharePct": 6.4
+      "marketSharePct": 9.4
     },
     {
       "symbol": "WOCKPHARMA",
@@ -13203,10 +13203,10 @@
       "price": 2284.8,
       "changePct": 0.25,
       "marketCap": 37131,
-      "pe": 94.5,
+      "pe": 85.9,
       "debtToEquity": 0.41,
       "roe": 7.8,
-      "eps": 24.2,
+      "eps": 26.6,
       "bookValue": 316.7,
       "dividendYield": 0.0,
       "profitTrend": [
@@ -13248,7 +13248,7 @@
         "Equity": 51158,
         "Cash": 66278
       },
-      "marketSharePct": 0.6
+      "marketSharePct": 0.5
     },
     {
       "symbol": "ZFCVINDIA",
@@ -13289,7 +13289,7 @@
       "roe": 1.4,
       "eps": 1.8,
       "bookValue": 129.1,
-      "dividendYield": 3.36,
+      "dividendYield": 3.37,
       "profitTrend": [
         48,
         141,
@@ -13343,7 +13343,7 @@
       "roe": 17.1,
       "eps": 34.1,
       "bookValue": 213.3,
-      "dividendYield": 2.74,
+      "dividendYield": 2.73,
       "profitTrend": [
         328,
         665,
@@ -13356,7 +13356,7 @@
         "Equity": 4719,
         "Cash": 416
       },
-      "marketSharePct": 0.4
+      "marketSharePct": 0.7
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -13365,7 +13365,7 @@
       "price": 1310.2,
       "changePct": -1.6,
       "marketCap": 130693,
-      "pe": 31.2,
+      "pe": 31.3,
       "debtToEquity": 0.46,
       "roe": 14.7,
       "eps": 41.9,
@@ -13397,7 +13397,7 @@
       "roe": 4.2,
       "eps": 7.7,
       "bookValue": 185.3,
-      "dividendYield": 0.27,
+      "dividendYield": 0.28,
       "profitTrend": [
         310,
         267,

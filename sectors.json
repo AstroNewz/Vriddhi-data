@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T00:06:57+05:30",
+  "lastUpdated": "2026-12-26T00:07:43+05:30",
   "sectors": [
     {
       "name": "Automobile and Auto Components",
@@ -9,7 +9,6 @@
         "M&M",
         "BAJAJ-AUTO",
         "EICHERMOT",
-        "TVSMOTOR",
         "MOTHERSON",
         "BOSCHLTD",
         "HYUNDAI",
@@ -44,12 +43,13 @@
         "ARE&M",
         "JBMA",
         "JKTYRE",
-        "OLECTRA"
+        "OLECTRA",
+        "TVSMOTOR"
       ]
     },
     {
       "name": "Capital Goods",
-      "medianPe": 43.9,
+      "medianPe": 44.1,
       "members": [
         "HAL",
         "BEL",
@@ -63,7 +63,6 @@
         "CUMMINSIND",
         "POLYCAB",
         "GVT&D",
-        "ASHOKLEY",
         "MAZDOCK",
         "APARINDS",
         "WELCORP",
@@ -81,7 +80,6 @@
         "ASTRAL",
         "THERMAX",
         "DATAPATTNS",
-        "AIAENG",
         "COCHINSHIP",
         "ESCORTS",
         "JYOTICNC",
@@ -119,7 +117,9 @@
         "INOXWIND",
         "JWL",
         "TARIL",
-        "RHIM"
+        "RHIM",
+        "AIAENG",
+        "ASHOKLEY"
       ]
     },
     {
@@ -230,7 +230,6 @@
         "VMM",
         "IRCTC",
         "URBANCO",
-        "JUBLFOOD",
         "EIHOTEL",
         "TBOTEK",
         "DEVYANI",
@@ -238,7 +237,8 @@
         "CARTRADE",
         "LEMONTREE",
         "INDIAMART",
-        "FIRSTCRY"
+        "FIRSTCRY",
+        "JUBLFOOD"
       ]
     },
     {
@@ -250,7 +250,7 @@
     },
     {
       "name": "Fast Moving Consumer Goods",
-      "medianPe": 43.0,
+      "medianPe": 42.6,
       "members": [
         "HINDUNILVR",
         "ITC",
@@ -290,10 +290,10 @@
         "ICICIBANK",
         "SBIN",
         "BAJFINANCE",
+        "LICI",
         "KOTAKBANK",
         "AXISBANK",
         "BAJAJFINSV",
-        "LICI",
         "SHRIRAMFIN",
         "SBILIFE",
         "BSE",
@@ -314,7 +314,6 @@
         "PAYTM",
         "IRFC",
         "PFC",
-        "MCX",
         "MUTHOOTFIN",
         "FEDERALBNK",
         "ICICIGI",
@@ -323,7 +322,6 @@
         "MOTILALOFS",
         "AUBANK",
         "BANKINDIA",
-        "RECLTD",
         "IDFCFIRSTB",
         "MAHABANK",
         "LTF",
@@ -383,12 +381,14 @@
         "CANFINHOME",
         "IEX",
         "AAVAS",
-        "APTUS"
+        "APTUS",
+        "MCX",
+        "RECLTD"
       ]
     },
     {
       "name": "Healthcare",
-      "medianPe": 58.0,
+      "medianPe": 58.1,
       "members": [
         "SUNPHARMA",
         "DIVISLAB",
@@ -440,7 +440,6 @@
       "name": "Information Technology",
       "medianPe": 28.1,
       "members": [
-        "TCS",
         "INFY",
         "HCLTECH",
         "WIPRO",
@@ -464,7 +463,8 @@
         "FRACTAL",
         "ZENSARTECH",
         "BSOFT",
-        "INTELLECT"
+        "INTELLECT",
+        "TCS"
       ]
     },
     {
@@ -479,7 +479,7 @@
     },
     {
       "name": "Metals & Mining",
-      "medianPe": 17.0,
+      "medianPe": 16.7,
       "members": [
         "JSWSTEEL",
         "ADANIENT",
@@ -505,12 +505,11 @@
     },
     {
       "name": "Oil Gas & Consumable Fuels",
-      "medianPe": 14.4,
+      "medianPe": 13.8,
       "members": [
         "RELIANCE",
         "ONGC",
         "COALINDIA",
-        "IOC",
         "BPCL",
         "GAIL",
         "HINDPETRO",
@@ -525,7 +524,8 @@
         "CHENNPETRO",
         "MGL",
         "VOGL",
-        "BHARATCOAL"
+        "BHARATCOAL",
+        "IOC"
       ]
     },
     {
@@ -555,7 +555,7 @@
     },
     {
       "name": "Realty",
-      "medianPe": 34.3,
+      "medianPe": 34.4,
       "members": [
         "DLF",
         "LODHA",
